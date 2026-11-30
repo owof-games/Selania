@@ -340,14 +340,12 @@
 			~ temp_PGEarth = player_earth_first_char
 			~ temp_PGAether = player_aether_first_char
 		
-		
 		- charES == SecondCharacter:
 			~ temp_PGWater = player_water_second_char
 			~ temp_PGAir = player_air_second_char
 			~ temp_PGFire= player_fire_second_char
 			~ temp_PGEarth = player_earth_second_char
 			~ temp_PGAether = player_aether_second_char
-		
 					
 		- charES == ThirdCharacter:
 			~ temp_PGWater = player_water_third_char

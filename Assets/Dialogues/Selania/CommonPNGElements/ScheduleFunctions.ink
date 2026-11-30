@@ -16,6 +16,7 @@
         VAR firstChar_delay = 2
         VAR secondChar_delay= 3
         VAR thirdChar_delay = 6
+        VAR fourthChar_delay = 3
         VAR openingKitchen_delay = 5
         VAR openingLibrary_delay = 6
         VAR openingNest_delay = 8
@@ -59,11 +60,13 @@
                 ~ thirdChar_storyStatus = story_storyStarted
                 
         //X movimenti dopo la furia della mentore, compare la quarta png
-        //- player_movementsCounter == delayFourthChar && mentor_meltdown:
-                //{debug: introduco {FourthCharacter} in scena.}
-                //~ move_entity(FourthCharacter, Forest)
+        - mentor_meltdown && (player_movementsCounter == fourthChar_delay):
+                {debug: introduco {FourthCharacter} in scena.}
+                ~ move_entity(FourthCharacter, Forest)
                 // ~ move_entity(chaletSmoke, Safekeeping)
-                //~ fourthChar_storyStatus = story_storyStarted
+                ~ fourthChar_storyStatus = story_storyStarted
+                //Aggiorniamo anche gli elementi apprezzati da Nonna
+                ~ fourthChar_coolElementsUpdate()
                 
         //E quando la storia della quarta è a tre, si presenta la mentore come uovo
         //- knowing_fourth_character.three && fifthChar_storyStatus == story_storyNotStarted:

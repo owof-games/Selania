@@ -28,6 +28,13 @@
         VAR fourthChar_mailPause = 0
         VAR fourthChar_mailPauseDuration = 5
 
+    //Lista degli elementi che apprezza
+        VAR fourthChar_coolElements = (airC, waterC, earthC, aetherC, fireC)
+    //E gestione del moltiplicatore
+        VAR fourthChar_elementMultiplier = 1
+        //La costante del moltiplicatore se ho un solo elemento da scegliere
+        VAR fourthChar_singleElementMultiplier = 2
+
 
 //Stato della PNG
     //Gestione nomi
@@ -175,6 +182,44 @@
         }
 
 
+
+//Funzione per aggiornare gli elementi che apprezza o non apprezza Nonna, e il moltiplicatore
+=== function fourthChar_coolElementsUpdate()
+    {
+    - player_firstStepStatus has airStatus or player_secondStepStatus has airStatus:
+        ~ fourthChar_coolElements -= airC
+    }
+
+    {
+    - player_firstStepStatus has fireStatus or player_secondStepStatus has fireStatus:
+        ~ fourthChar_coolElements -= fireC
+    }
+
+    {
+    - player_firstStepStatus has waterStatus or player_secondStepStatus has waterStatus:
+        ~ fourthChar_coolElements -= waterC
+    }
+
+    {
+    - player_firstStepStatus has aetherStatus or player_secondStepStatus has aetherStatus:
+        ~ fourthChar_coolElements -= aetherC
+    }
+
+    {
+    - player_firstStepStatus has earthStatus or player_secondStepStatus has earthStatus:
+        ~ fourthChar_coolElements -= earthC
+    }
+
+
+    //Aggiorno il moltiplicatore: la logica è che se ho un solo colore da evitare, allora prendo un +2 quando lo ingaggio.
+    {
+            - player_firstStepStatus == player_secondStepStatus:
+                ~ fourthChar_elementMultiplier = fourthChar_singleElementMultiplier
+            
+            - else:
+                ~ fourthChar_elementMultiplier = 1   
+
+    }
 
 
 === fourth_char_closing_storylet ===

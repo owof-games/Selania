@@ -832,12 +832,60 @@ VAR glyph_rewritingMultiplier = 3
 
 
 === function updateFourthCharacterRelation()
-// DA CREARE
-~ secondChar_relationshipIndicator = secondChar_aether + secondChar_water - secondChar_air
+~ temp tempFourthAir = 0
+~ temp tempFourthAether = 0
+~ temp tempFourthWater = 0
+~ temp tempFourthEarth = 0
+~ temp tempFourthFire = 0
+
+    {
+        - fourthChar_coolElements hasnt airC:
+            ~ tempFourthAir = fourthChar_last_air - fourthChar_air
+        - else:
+            ~ tempFourthAir = fourthChar_air - fourthChar_last_air
+    }
+
+    {
+        - fourthChar_coolElements hasnt aetherC:
+            ~ tempFourthAether = fourthChar_last_aether- fourthChar_aether
+        - else:
+            ~ tempFourthAether = fourthChar_aether - fourthChar_last_aether
+    }
+
+    {
+        - fourthChar_coolElements hasnt waterC:
+            ~ tempFourthWater = fourthChar_last_water - fourthChar_water
+        - else:
+            ~ tempFourthWater = fourthChar_water - fourthChar_last_water
+    }
+
+    {
+        - fourthChar_coolElements hasnt earthC:
+            ~ tempFourthEarth = fourthChar_last_earth - fourthChar_earth
+        - else:
+            ~ tempFourthEarth =  fourthChar_earth - fourthChar_last_earth
+    }
+
+    {
+        - fourthChar_coolElements hasnt fireC:
+            ~ tempFourthFire = fourthChar_last_fire - fourthChar_fire
+        - else:
+            ~ tempFourthFire = fourthChar_fire - fourthChar_last_fire
+    }
+
+// °°°° tempFourthAir è {tempFourthAir}
+// °°°° tempFourthAether è {tempFourthAether}
+// °°°° tempFourthWater è {tempFourthWater}
+// °°°° tempFourthEarth è {tempFourthEarth}
+// °°°° tempFourthFire è {tempFourthFire}
+
+TODO: per bilanciamento, valutare se mettere il moltiplicatore solo se il valore è in decremento.
+
+    ~ fourthChar_relationshipIndicator += (tempFourthAir + tempFourthAether + tempFourthWater + tempFourthEarth + tempFourthFire) * fourthChar_elementMultiplier
 
 === function updateFifthCharacterRelation()
 // DA CREARE
-~ secondChar_relationshipIndicator = secondChar_aether + secondChar_water - secondChar_air
+~ fifthChar_relationshipIndicator = secondChar_aether + secondChar_water - secondChar_air
 
 
 
