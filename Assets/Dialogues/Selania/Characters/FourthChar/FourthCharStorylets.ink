@@ -47,7 +47,7 @@
         {charTag(FourthCharacter, "neutral")}:                          Però questo posto mi ricorda qualcosa.
         {charTag(FourthCharacter, "frustrated")}:                       È come quando hai una parola sulla punta della lingua, che fastidio!
         {charTag(FourthCharacter, "neutral")}:                          Vabbè.
-                                                                        Se lo vede Massimiliano, dieci minuti dieci e ti fa una presentazione su come renderlo un "resort turistico" e ti rincoglionisce a suon di "investimenti", "futuro, "produttività".
+                                                                        Se lo vede Massimiliano, dieci minuti dieci e ti fa una presentazione su come renderlo un "resort per nomadi digitali" e ti rincoglionisce a suon di "investimenti", "futuro, "produttività".
         {charTag(FourthCharacter, "frustrated")}:                       Ah no, ora è nel periodo AI.
         {charTag(FourthCharacter, "verbose")}:                          Raserebbe tutto al suolo per farci un capannone per i suoi macchinini stupidi.
         {charTag(FourthCharacter, "neutral")}:                          Massimiliano è mio nipote.
