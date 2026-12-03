@@ -33,7 +33,8 @@
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovTwo && grimoire_fourthChar hasnt grimWitchMolotovThree:
                 -> witch_and_fourth_three
 
-            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovThree && grimoire_fourthChar hasnt grimWitchMolotovFour:
+            //Questo parte solo dopo la cucinata con Strega
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovThree && grimoire_witch has grimWitchCookingWithTheWitch && grimoire_fourthChar hasnt grimWitchMolotovFour:
                 -> witch_and_fourth_four     
 
     
