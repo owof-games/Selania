@@ -502,8 +502,8 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
 
                         ********************************/
 
+    //First Character
         {
-            //First Char
             - first_second_chit_chat && grimoire_firstChar hasnt grimFirstSecondChar:
                 ~ grimoire_firstChar += grimFirstSecondChar
                 ~ grimoire_secondChar += grimFirstSecondChar
@@ -539,9 +539,10 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                 ~ grimoire_thirdChar += grimFirstThirdChar 
         }
 
+    //Second Character
         TODO: controllare se ha senso o meno qui perché mi sa che sono due storylets diversi a generare questo contenuto
         {
-            //Second Char
+            
             - about_violence_and_peace && grimoire_secondChar hasnt grimSecondCharMentorOne:
                 ~ grimoire_secondChar += grimSecondCharMentorOne
                 ~ grimoire_fifthChar += grimSecondCharMentorOne
@@ -551,8 +552,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                 //Le conversazioni complicate come Mentore la affaticano mediamente
                 -> fifth_char_spoons_decrement(fifthMediumEvent) ->  
         }
-
-       
 
         {
             - frog_and_second_char_chit_chat && grimoire_secondChar hasnt grimSecondCharFranco:
@@ -568,9 +567,8 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                 ~ grimoire_thirdChar += grimSecondThirdChar
         }
 
-
+    //Third Character
         {
-            //Third Char
             - third_mentor_chit_chat && grimoire_thirdChar hasnt grimThirdCharMentor:
                 ~ grimoire_thirdChar += grimThirdCharMentor
                 ~ grimoire_fifthChar += grimThirdCharMentor
@@ -606,60 +604,63 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                 ~ frog_commonStoryletsPause = frog_commonStoryletsPauseMaxValue
         }
 
+    //Fifth Character
+        //Come Mentore
+            {
+                - the_witch_and_the_mentor && grimoire_fifthChar hasnt grimMentorWitchOne:
+                    ~ grimoire_fifthChar += grimMentorWitchOne
+                    ~ grimoire_witch += grimMentorWitchOne
+                    {
+                        - player_somethingStrange has strangeVase:
+                            ~ player_somethingStrange -= strangeVase
 
-        {
-            //Mentor
-            - the_witch_and_the_mentor && grimoire_fifthChar hasnt grimMentorWitchOne:
-                ~ grimoire_fifthChar += grimMentorWitchOne
-                ~ grimoire_witch += grimMentorWitchOne
-                {
-                    - player_somethingStrange has strangeVase:
-                        ~ player_somethingStrange -= strangeVase
+                    }
+                //Le conversazioni condivise come Mentore la affaticano mediamente
+                    -> fifth_char_spoons_decrement(fifthMediumEvent) ->    
+            }
 
-                }
-            //Le conversazioni condivise come Mentore la affaticano mediamente
-                -> fifth_char_spoons_decrement(fifthMediumEvent) ->    
-        }
-
-        {
-            - frog_and_mentor_chit_chat && grimoire_fifthChar hasnt grimMentorFranco:
-                ~ grimoire_fifthChar += grimMentorFranco
-                ~ grimoire_franco += grimMentorFranco
-                ~ player_somethingStrangeTalkable += strangeMentor
-                //Mettiamo in pausa gli storylets con Franco
-                ~ frog_commonStoryletsPause = frog_commonStoryletsPauseMaxValue
-            //Le conversazioni condivise come Mentore la affaticano mediamente
-                -> fifth_char_spoons_decrement(fifthMediumEvent) ->    
-        }
+            {
+                - frog_and_mentor_chit_chat && grimoire_fifthChar hasnt grimMentorFranco:
+                    ~ grimoire_fifthChar += grimMentorFranco
+                    ~ grimoire_franco += grimMentorFranco
+                    ~ player_somethingStrangeTalkable += strangeMentor
+                    //Mettiamo in pausa gli storylets con Franco
+                    ~ frog_commonStoryletsPause = frog_commonStoryletsPauseMaxValue
+                //Le conversazioni condivise come Mentore la affaticano mediamente
+                    -> fifth_char_spoons_decrement(fifthMediumEvent) ->    
+            }
 
 
-        {
-            //Feedback sulle png
-            - first_character_feedback && grimoire_firstChar hasnt grimFirstCharMentorFeedback:
-                ~ grimoire_firstChar += grimFirstCharMentorFeedback
-        }
+            {
+                //Feedback sulle png
+                - first_character_feedback && grimoire_firstChar hasnt grimFirstCharMentorFeedback:
+                    ~ grimoire_firstChar += grimFirstCharMentorFeedback
+            }
 
-        {
-            - second_character_feedback && grimoire_secondChar hasnt grimSecondCharMentorFeedback:
-                ~ grimoire_secondChar += grimSecondCharMentorFeedback
-        }
+            {
+                - second_character_feedback && grimoire_secondChar hasnt grimSecondCharMentorFeedback:
+                    ~ grimoire_secondChar += grimSecondCharMentorFeedback
+            }
 
-        {
-            - third_character_feedback && grimoire_thirdChar hasnt grimThirdCharMentorFeedback:
-                ~ grimoire_thirdChar += grimThirdCharMentorFeedback
-        }
+            {
+                - third_character_feedback && grimoire_thirdChar hasnt grimThirdCharMentorFeedback:
+                    ~ grimoire_thirdChar += grimThirdCharMentorFeedback
+            }
 
-        {
-            - fourth_character_feedback && grimoire_fourthChar hasnt grimFourthCharMentorFeedback:
-                ~ grimoire_fourthChar += grimFourthCharMentorFeedback
-        }
+            {
+                - fourth_character_feedback && grimoire_fourthChar hasnt grimFourthCharMentorFeedback:
+                    ~ grimoire_fourthChar += grimFourthCharMentorFeedback
+            }
 
-        {
-            - fifth_character_feedback && grimoire_fifthChar hasnt grimFifthCharMentorFeedback:
-                ~ grimoire_fifthChar += grimFifthCharMentorFeedback    
+            {
+                - fifth_character_feedback && grimoire_fifthChar hasnt grimFifthCharMentorFeedback:
+                    ~ grimoire_fifthChar += grimFifthCharMentorFeedback    
 
-        }
-        //Nonna e Mostro
+            }
+
+        //Come Mostro
+
+    //Nonna e Mostro
         {
             - monster_and_molotov_one && grimoire_fifthChar hasnt grimMonsterMolotovOne:
                 ~ grimoire_fourthChar += grimMonsterMolotovOne
@@ -707,6 +708,35 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
             //Le conversazioni condivise come Mostro la affaticano un poco
                 -> fifth_char_spoons_decrement(fifthLightEvent) ->     
         }
+
+
+    
+    //Strega e Nonna
+        {
+            - witch_and_fourth_one && grimoire_fourthChar hasnt grimWitchMolotovOne:
+                ~ grimoire_fourthChar += grimWitchMolotovOne
+                ~ grimoire_witch += grimWitchMolotovOne
+        }
+
+        {
+            - witch_and_fourth_two && grimoire_fourthChar hasnt grimWitchMolotovTwo:
+                ~ grimoire_fourthChar += grimWitchMolotovTwo
+                ~ grimoire_witch += grimWitchMolotovTwo  
+        }
+
+        {
+            - witch_and_fourth_three && grimoire_fourthChar hasnt grimWitchMolotovThree:
+                ~ grimoire_fourthChar += grimWitchMolotovThree
+                ~ grimoire_witch += grimWitchMolotovThree
+        }
+
+        {
+            - witch_and_fourth_four && grimoire_fourthChar hasnt grimWitchMolotovFour:
+                ~ grimoire_fourthChar += grimWitchMolotovFour
+                ~ grimoire_witch += grimWitchMolotovFour
+        }
+
+
 
                         /******************************
 
@@ -1197,60 +1227,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                 ~ grimoire_fourthChar += grimFourthCharThirteen
         }
 
-        //Storylets condivisi
-        //Strega
-        {
-            - witch_and_fourth_one && grimoire_fourthChar hasnt grimWitchMolotovOne:
-                ~ grimoire_fourthChar += grimWitchMolotovOne  
-        }
-
-        {
-            - witch_and_fourth_two && grimoire_fourthChar hasnt grimWitchMolotovTwo:
-                ~ grimoire_fourthChar += grimWitchMolotovTwo     
-        }
-
-        {
-            - witch_and_fourth_three && grimoire_fourthChar hasnt grimWitchMolotovThree:
-                ~ grimoire_fourthChar += grimWitchMolotovThree
-        }
-
-        {
-            - witch_and_fourth_four && grimoire_fourthChar hasnt grimWitchMolotovFour:
-                ~ grimoire_fourthChar += grimWitchMolotovFour 
-        }
-
-        //Mostro
-
-        {
-            - fourth_and_fifth_one && grimoire_fourthChar hasnt grimMonsterMolotovOne:
-                ~ grimoire_fourthChar += grimMonsterMolotovOne  
-        }
-
-        {
-            - fourth_and_fifth_two && grimoire_fourthChar hasnt grimMonsterMolotovTwo:
-                ~ grimoire_fourthChar += grimMonsterMolotovTwo     
-        }
-
-        {
-            - fourth_and_fifth_three && grimoire_fourthChar hasnt grimMonsterMolotovThree:
-                ~ grimoire_fourthChar += grimMonsterMolotovThree
-        }
-
-        {
-            - fourth_and_fifth_four && grimoire_fourthChar hasnt grimMonsterMolotovFour:
-                ~ grimoire_fourthChar += grimMonsterMolotovFour 
-        }
-
-        {
-            - fourth_and_fifth_five && grimoire_fourthChar hasnt grimMonsterMolotovFive:
-                ~ grimoire_fourthChar += grimMonsterMolotovFive
-        }
-
-        {
-            - fourth_and_fifth_six && grimoire_fourthChar hasnt grimMonsterMolotovSix:
-                ~ grimoire_fourthChar += grimMonsterMolotovSix 
-        }
-
         //Storylets legati alla cucina
         {
             - cooking_with_fourth_char.first_theme && grimoire_fourthChar hasnt grimFourthCharKitchenOne:
@@ -1489,39 +1465,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
             - fifth_char_main_storylets.six && grimoire_fifthChar hasnt grimFifthCharSix:
                 ~ grimoire_fifthChar += grimFifthCharSix
         }
-
-        //Condivisi con Nonna
-        {
-            - fourth_and_fifth_one && grimoire_fifthChar hasnt grimMonsterMolotovOne:
-                ~ grimoire_fifthChar += grimMonsterMolotovOne  
-        }
-
-        {
-            - fourth_and_fifth_two && grimoire_fifthChar hasnt grimMonsterMolotovTwo:
-                ~ grimoire_fifthChar += grimMonsterMolotovTwo     
-        }
-
-        {
-            - fourth_and_fifth_three && grimoire_fifthChar hasnt grimMonsterMolotovThree:
-                ~ grimoire_fifthChar += grimMonsterMolotovThree
-        }
-
-        {
-            - fourth_and_fifth_four && grimoire_fifthChar hasnt grimMonsterMolotovFour:
-                ~ grimoire_fifthChar += grimMonsterMolotovFour 
-        }
-
-        {
-            - fourth_and_fifth_five && grimoire_fifthChar hasnt grimMonsterMolotovFive:
-                ~ grimoire_fifthChar += grimMonsterMolotovFive
-        }
-
-        {
-            - fourth_and_fifth_six && grimoire_fifthChar hasnt grimMonsterMolotovSix:
-                ~ grimoire_fifthChar += grimMonsterMolotovSix 
-        }
-
-
 
 
                         /******************************

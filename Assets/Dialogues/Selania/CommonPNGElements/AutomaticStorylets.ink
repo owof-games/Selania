@@ -52,22 +52,22 @@
 
         //Tra Nonna e Mostro    
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar hasnt grimMonsterMolotovOne:
-            -> fourth_and_fifth_one
+            -> monster_and_molotov_one
 
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovOne && grimoire_fourthChar hasnt grimMonsterMolotovTwo:
-            -> fourth_and_fifth_two
+            -> monster_and_molotov_two
 
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovTwo && grimoire_fourthChar hasnt grimMonsterMolotovThree:
-            -> fourth_and_fifth_three
+            -> monster_and_molotov_three
 
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovThree && grimoire_fourthChar hasnt grimMonsterMolotovFour:
-            -> fourth_and_fifth_four
+            -> monster_and_molotov_four
 
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovFour && grimoire_fourthChar hasnt grimMonsterMolotovFive:
-            -> fourth_and_fifth_five
+            -> monster_and_molotov_five
 
             - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovFive && grimoire_fourthChar hasnt grimMonsterMolotovSix:
-            -> fourth_and_fifth_six
+            -> monster_and_molotov_six
 
     
     //Con PNG e Mentore
