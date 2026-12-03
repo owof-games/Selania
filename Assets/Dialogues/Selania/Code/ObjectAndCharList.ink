@@ -11,14 +11,15 @@
     FromKitchenToPond,
     FromDumpToForest
     
-    LIST listStaticObjects = TheWitch, ReadingPlace, StartingNote, Arbustini, NightMode,  DoggoNoLetters
+    LIST listStaticObjects =  ReadingPlace, StartingNote, Arbustini, NightMode,  DoggoNoLetters
     
     LIST listConditionalObjects =  
     CookingWithFirstCharOBJ, CookingWithSecondCharOBJ, FirstCharCookingAloneOBJ, SecondCharCookingAloneOBJ, EatingWithSecondCharOBJ, EatingWithFirstCharOBJ, CookingWithThirdCharOBJ, EatingWithThirdCharOBJ, ThirdCharCookingAloneOBJ,
     firstDumpOBJ, secondDumpOBJ, thirdDumpOBJ, fourthDumpOBJ, fifthDumpOBJ, CookingWithFourthCharOBJ, EatingWithFourthCharOBJ, CookingWithFifthCharOBJ, EatingWithFifthCharOBJ, FourthCharCookingAloneOBJ, FifthCharCookingAloneOBJ, CookingWithFranco,
     mapDump, mapKitchen, mapGreenhouse, mapLibrary, mapNest, 
     docDump, docKitchen, docGreenhouse, docNest, docLibrary, Clothespin,
-    Owl
+    Owl,
+    TheWitch, KitchenWitch, TheClosedWitch
     
     LIST listAnimations = 
     Birds,

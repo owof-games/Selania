@@ -35,6 +35,27 @@
             {player_name} ha ascoltato l'ultimo pezzo della mia storia, quella in cui ho ricordato il motto di un'amica vera, "Noi siamo le nostre relazioni". Un'amica che aveva passato due anni a cucinare per darci uno spazio di unione, sempre pronta ad ascoltarci. Noi siamo le nostre relazioni. E se volevo comprendere questo luogo, dovevo ritrovarmi altrove. Per conoscere l'acqua, devi diventare acqua. Per conoscere questo luogo, sono diventata questo luogo. Seduta, ho ascoltato perdendomi nelle dissertazioni delle libellule e gli amori delle lucciole, nei canti delle api e i desideri degli uccelli fino a quando non ho trovato il nome di questo luogo, fino a quando non abbiamo rinunciato al nostro e siamo diventate Selanìa.
     }
 
+    //Storylets con Nonna
+    {
+        - grimoire_witch has grimWitchMolotovOne:
+            ~ grimWitchMolotovOne_text()
+    }
+
+    {
+        - grimoire_witch has grimWitchMolotovTwo:
+            ~ grimWitchMolotovTwo_text()
+    }
+
+    {
+        - grimoire_witch has grimWitchMolotovThree:
+            ~ grimWitchMolotovThree_text()
+    }
+
+    {
+        - grimoire_witch has grimWitchMolotovFour:
+            ~ grimWitchMolotovFour_text()
+    }
+
     //Debrief
     {
         - grimoire_witch has grimWitchFirstDebrief:
@@ -77,6 +98,13 @@
         - grimoire_witch has grimWitchThirdChar:
             ~ grimWitchThirdChar_text()     
     }
+
+    //Cucina
+    {
+        - grimoire_witch has grimWitchCookingWithTheWitch:
+            ssss
+    }
+
 
     
     + [Index #bookmark:index]

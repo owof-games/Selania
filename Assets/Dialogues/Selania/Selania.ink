@@ -75,6 +75,7 @@
     INCLUDE Characters\Witch\WitchStorylets.ink
     INCLUDE Characters\Witch\WitchTutorial.ink
     INCLUDE Characters\Witch\WitchFeedbacks.ink
+    INCLUDE Characters\Witch\WitchFunctionalStorylets.ink
    
     //Riscrivibili
     INCLUDE Characters\FirstChar\FirstCharDialogueManager.ink
@@ -203,6 +204,7 @@
     INCLUDE Kitchen\ThirdCharFoodChat.ink
     INCLUDE Kitchen\FourthCharFoodChat.ink
     INCLUDE Kitchen\FifthCharFoodChat.ink
+    INCLUDE Kitchen\WitchCooking.ink
 
 //Library
     INCLUDE Library\Library.ink

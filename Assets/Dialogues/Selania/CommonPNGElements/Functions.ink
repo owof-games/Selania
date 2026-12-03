@@ -1505,6 +1505,20 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         }
 
         {
+            - witch_meet_me_at_the_kitchen && grimoire_witch hasnt grimWitchMeetMeAthTheKitchen:
+                ~ grimoire_witch += grimWitchMeetMeAthTheKitchen
+                //Sposto poi gli assets
+                    ~ move_entity(KitchenWitch, Kitchen)
+                    ~ move_entity(TheWitch, Safekeeping)
+                    ~ move_entity(TheClosedWitch, Dump)
+        }
+
+        {
+            - cooking_with_the_witch && grimoire_witch hasnt grimWitchCookingWithTheWitch:
+                ~ grimoire_witch += grimWitchCookingWithTheWitch
+        }
+
+        {
         
             //Debrief
             - witch_first_debrief && grimoire_witch hasnt grimWitchFirstDebrief:

@@ -511,6 +511,9 @@ VAR letters_doggoPause = false
         - contentsKitchen has FrancoCucina:
             ~ kitchen_kitchenOccupied = true
 
+        - contentsKitchen has KitchenWitch:
+            ~ kitchen_kitchenOccupied = true    
+
         - else:
             ~ kitchen_kitchenOccupied = false            
     }
@@ -650,7 +653,7 @@ VAR letters_doggoPause = false
         
     
 
-    //TerzoPNG
+    //Boccale
         {
             - kitchen_thirdCharHasCooked == false && kitchen_kitchenOccupied == false && grimoire_thirdChar has grimThirdCharOne && (kitchen_cookingAloneCoolDown == 0) && thirdChar_LibraryInvite == false && thirdChar_storyStatus == story_storyStarted  && grimoire_thirdChar != ():
                 {debug_kitchen: le condizioni per far cucinare Boccale da solo sono valide.}
@@ -726,7 +729,7 @@ VAR letters_doggoPause = false
 
 
 
-    //QuartaPNG
+    //Nonna
         {
             - kitchen_fourthCharHasCooked == false && kitchen_kitchenOccupied == false && grimoire_fourthChar has grimFourthCharOne && (kitchen_cookingAloneCoolDown == 0) && fourthChar_storyStatus == story_storyStarted:
                 {debug_kitchen: le condizioni per far cucinare Nonna da sola sono valide.}
@@ -800,7 +803,7 @@ VAR letters_doggoPause = false
         }
 
 
-     //QuintaPNG
+    //Mostro
         {
             - kitchen_fifthCharHasCooked == false && kitchen_kitchenOccupied == false && grimoire_fifthChar has grimFifthCharOne && (kitchen_cookingAloneCoolDown == 0) && fifthChar_storyStatus == story_storyStarted:
                 {debug_kitchen: le condizioni per far cucinare Boccale da solo sono valide.}
@@ -864,6 +867,31 @@ VAR letters_doggoPause = false
                    ~ move_entity(FifthCharacterCucina, Safekeeping)
                    ~ kitchen_kitchenOccupied = false
                    {debug_kitchen: boccale ha smesso di aspettarci in cucina.}
+            }
+        }
+        
+        //Diminuzione del cooldown 
+        {
+            - kitchen_cookingAloneCoolDown > 0:
+                ~ kitchen_cookingAloneCoolDown --
+        }
+
+    //Strega
+        //Gestione attesa in cucina di Strega se ci ha invitate a cucinare
+        {   
+            - grimoire_witch has grimWitchMeetMeAthTheKitchen:
+            {debug_kitchen: Strega ci aspetta in cucina}
+            
+            {
+                - kitchen_witchCharCookingTogetherWaiting < kitchen_witchCharCookingMAXTogetherWaiting:
+                    ~ kitchen_witchCharCookingTogetherWaiting ++
+                    {debug_kitchen: Strega ci aspetta in cucina da {kitchen_fifthCharCookingTogetherWaiting}.}
+
+                - else:
+                   ~ kitchen_witchCharCookingTogetherWaiting = 0
+                  {charTag(TheWitch, witch_state())}:                         <i>{~ Strega ci dice che ci sta aspettando|Strega ci ripete di nuovo che ci sta aspettando}
+
+                
             }
         }
         

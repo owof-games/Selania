@@ -19,6 +19,11 @@
     LIST witch_possibleNames = (Luna), (Strega), (Radice), (Fiamma), (Parola)
     VAR witch_actualName = ()
 
+//Variabili per la gestione della cucina
+    VAR kitchen_witchCharCookingTogetherWaiting = 0
+    VAR kitchen_witchCharCookingMAXTogetherWaiting = 10
+
+
 //Altre variabili
     //Boccale "convocato" alla discarica per la queerizzazione
     VAR witch_thirdCharSummoned = false

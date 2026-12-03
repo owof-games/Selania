@@ -131,94 +131,94 @@
                 -> ending_demo    
 }  
 
-/*******************************************
+                /*******************************************
 
-            STORYLETS SOLITARI
-            AUTOMATICI
+                            STORYLETS SOLITARI
+                            AUTOMATICI
 
-*******************************************/
+                *******************************************/
  //First Character
-{   
-    //Cucina
-        //Chitarra ha cucinato, e vediamo la scena del dono (a sé stessa)
-        - are_two_entities_together(FirstCharacter, PG) && kitchen_firstCharHasCooked == true && kitchen_firstCharIsCooking == false && grimoire_firstChar hasnt grimFirstCharKitchenAlone:
-            -> food_gift_first_char
+    {   
+        //Cucina
+            //Chitarra ha cucinato, e vediamo la scena del dono (a sé stessa)
+            - are_two_entities_together(FirstCharacter, PG) && kitchen_firstCharHasCooked == true && kitchen_firstCharIsCooking == false && grimoire_firstChar hasnt grimFirstCharKitchenAlone:
+                -> food_gift_first_char
 
-    //Racconto di Aza letto
-        - are_two_entities_together(FirstCharacter, PG) && library_readStories has Aza && grimoire_firstChar hasnt grimFirstCharNovel:
-            -> a_story_of_revenge
-    
-    //Commento sul cane    
-        - are_two_entities_together(FirstCharacter, PG) && (grimoire_secondChar has grimSecondCharLetterOne or grimoire_thirdChar has grimThirdCharLetterOne) && grimoire_firstChar hasnt grimFirstCharDog:
-            -> dog_first_char 
+        //Racconto di Aza letto
+            - are_two_entities_together(FirstCharacter, PG) && library_readStories has Aza && grimoire_firstChar hasnt grimFirstCharNovel:
+                -> a_story_of_revenge
+        
+        //Commento sul cane    
+            - are_two_entities_together(FirstCharacter, PG) && (grimoire_secondChar has grimSecondCharLetterOne or grimoire_thirdChar has grimThirdCharLetterOne) && grimoire_firstChar hasnt grimFirstCharDog:
+                -> dog_first_char 
 
-    //Commento su fuga Boccale
-        -  are_two_entities_together(FirstCharacter, PG) && thirdChar_storyStatus == story_storyRemote && grimoire_firstChar hasnt grimFirstCharThirdCharDepartureComment:    
-            -> first_char_third_char_departure_comment
+        //Commento su fuga Boccale
+            -  are_two_entities_together(FirstCharacter, PG) && thirdChar_storyStatus == story_storyRemote && grimoire_firstChar hasnt grimFirstCharThirdCharDepartureComment:    
+                -> first_char_third_char_departure_comment
 
-    //Commento su partenza Riccio
-        -  are_two_entities_together(FirstCharacter, PG) && secondChar_storyStatus == story_storyPostal && grimoire_firstChar hasnt grimFirstCharSecondCharDepartureComment:    
-            -> first_char_second_char_departure_comment        
-}
+        //Commento su partenza Riccio
+            -  are_two_entities_together(FirstCharacter, PG) && secondChar_storyStatus == story_storyPostal && grimoire_firstChar hasnt grimFirstCharSecondCharDepartureComment:    
+                -> first_char_second_char_departure_comment        
+    }
 
 //Second Character
-{
-    //Lettura Riccio
-        - are_two_entities_together(SecondCharacter, PG) && library_readStories has Lamia && grimoire_secondChar hasnt grimSecondCharNovel:
-            -> a_story_of_rebellion
-                
-    //Commento sul cane    
-        - are_two_entities_together(SecondCharacter, PG) && (grimoire_firstChar has grimFirstCharLetterOne or grimoire_thirdChar has grimThirdCharLetterOne) && grimoire_secondChar hasnt grimSecondCharDog:
-            -> dog_second_char
+    {
+        //Lettura Riccio
+            - are_two_entities_together(SecondCharacter, PG) && library_readStories has Lamia && grimoire_secondChar hasnt grimSecondCharNovel:
+                -> a_story_of_rebellion
+                    
+        //Commento sul cane    
+            - are_two_entities_together(SecondCharacter, PG) && (grimoire_firstChar has grimFirstCharLetterOne or grimoire_thirdChar has grimThirdCharLetterOne) && grimoire_secondChar hasnt grimSecondCharDog:
+                -> dog_second_char
 
-    //Commento su fuga Boccale
-        -  are_two_entities_together(SecondCharacter, PG) && thirdChar_storyStatus == story_storyRemote && grimoire_secondChar hasnt grimSecondCharThirdCharDepartureComment:    
-            -> second_char_third_char_departure_comment
+        //Commento su fuga Boccale
+            -  are_two_entities_together(SecondCharacter, PG) && thirdChar_storyStatus == story_storyRemote && grimoire_secondChar hasnt grimSecondCharThirdCharDepartureComment:    
+                -> second_char_third_char_departure_comment
 
-    //Commento su partenza Chitarra
-        -  are_two_entities_together(SecondCharacter, PG) && firstChar_storyStatus == story_storyPostal && grimoire_secondChar hasnt grimSecondCharFirstCharDepartureComment:    
-            -> second_char_first_char_departure_comment              
+        //Commento su partenza Chitarra
+            -  are_two_entities_together(SecondCharacter, PG) && firstChar_storyStatus == story_storyPostal && grimoire_secondChar hasnt grimSecondCharFirstCharDepartureComment:    
+                -> second_char_first_char_departure_comment              
 
-}
+    }
 
 //Third Character
-{
-    //Commento post incontro con la strega
-    - grimoire_thirdChar has grimWitchThirdChar && grimoire_thirdChar hasnt grimWitchThirdCharFollowUp:
-            -> third_witch_follow_up
-    
-    //Boccale ha cucinato, e vediamo la scena del dono
-        - are_two_entities_together(ThirdCharacter, PG)  && kitchen_thirdCharHasCooked == true  && kitchen_thirdCharIsCooking == false && grimoire_thirdChar hasnt grimThirdCharKitchenAlone:
-            -> food_gift_third_char        
+    {
+        //Commento post incontro con la strega
+        - grimoire_thirdChar has grimWitchThirdChar && grimoire_thirdChar hasnt grimWitchThirdCharFollowUp:
+                -> third_witch_follow_up
+        
+        //Boccale ha cucinato, e vediamo la scena del dono
+            - are_two_entities_together(ThirdCharacter, PG)  && kitchen_thirdCharHasCooked == true  && kitchen_thirdCharIsCooking == false && grimoire_thirdChar hasnt grimThirdCharKitchenAlone:
+                -> food_gift_third_char        
 
-    //Lettura Boccale
-        - are_two_entities_together(ThirdCharacter, PG) && library_readStories has Maura && grimoire_thirdChar hasnt grimThirdCharNovel:
-            -> third_read_story_library
-                
-    //Commento sul cane    
-        - are_two_entities_together(ThirdCharacter, PG) && (grimoire_firstChar has grimFirstCharLetterOne or grimoire_secondChar has grimSecondCharLetterOne) && grimoire_thirdChar hasnt grimThirdCharDog:
-            -> dog_third_char        
+        //Lettura Boccale
+            - are_two_entities_together(ThirdCharacter, PG) && library_readStories has Maura && grimoire_thirdChar hasnt grimThirdCharNovel:
+                -> third_read_story_library
+                    
+        //Commento sul cane    
+            - are_two_entities_together(ThirdCharacter, PG) && (grimoire_firstChar has grimFirstCharLetterOne or grimoire_secondChar has grimSecondCharLetterOne) && grimoire_thirdChar hasnt grimThirdCharDog:
+                -> dog_third_char        
 
-    //Commento su partenza Riccio
-        -  are_two_entities_together(ThirdCharacter, PG) && secondChar_storyStatus == story_storyPostal && grimoire_thirdChar hasnt grimThirdCharSecondCharDepartureComment:    
-            -> third_char_second_char_departure_comment              
+        //Commento su partenza Riccio
+            -  are_two_entities_together(ThirdCharacter, PG) && secondChar_storyStatus == story_storyPostal && grimoire_thirdChar hasnt grimThirdCharSecondCharDepartureComment:    
+                -> third_char_second_char_departure_comment              
 
-    //Commento su partenza Chitarra
-        -  are_two_entities_together(ThirdCharacter, PG) && firstChar_storyStatus == story_storyPostal && grimoire_thirdChar hasnt grimThirdCharFirstCharDepartureComment:    
-            -> third_char_first_char_departure_comment             
-} 
+        //Commento su partenza Chitarra
+            -  are_two_entities_together(ThirdCharacter, PG) && firstChar_storyStatus == story_storyPostal && grimoire_thirdChar hasnt grimThirdCharFirstCharDepartureComment:    
+                -> third_char_first_char_departure_comment             
+    } 
 
 
 //Fourth Character
-{
-    //Lettura Boccale
-        - are_two_entities_together(FourthCharacter, PG) && library_readStories has CeciliaFormicola && grimoire_fourthChar hasnt grimFourthCharNovel:
-            -> fourth_read_story_library
+    {
+        //Lettura Boccale
+            - are_two_entities_together(FourthCharacter, PG) && library_readStories has CeciliaFormicola && grimoire_fourthChar hasnt grimFourthCharNovel:
+                -> fourth_read_story_library
 
-    //(Primo?) sul cane    
-        - are_two_entities_together(FourthCharacter, PG) && grimoire_thirdChar has grimThirdCharLetterOne && grimoire_fourthChar hasnt grimFourthCharDog:
-            -> dog_fourth_char  
-}
+        //(Primo?) sul cane    
+            - are_two_entities_together(FourthCharacter, PG) && grimoire_thirdChar has grimThirdCharLetterOne && grimoire_fourthChar hasnt grimFourthCharDog:
+                -> dog_fourth_char  
+    }
 
 
 //Fifth Character
@@ -244,20 +244,23 @@
 
 
 //Witch
-{
-    //Apertura di tutti i sigilli
-    - LIST_COUNT(story_endedStories) > 2 && grimoire_witch hasnt grimWitchAllSigilsOpened && grimoire_thirdChar has grimThirdCharLetterSeven: 
-        -> witch_allSigils_opening
+    {
+        //Apertura di tutti i sigilli
+        - LIST_COUNT(story_endedStories) > 2 && grimoire_witch hasnt grimWitchAllSigilsOpened && grimoire_thirdChar has grimThirdCharLetterSeven: 
+            -> witch_allSigils_opening
 
-    //Commento sulle appendici
-    - grimoire_appendices != () && grimoire_appendices hasnt grimWitchAboutAppendices && player_nameChosen == true:
-        -> witch_about_appendices
+        //Commento sulle appendici
+        - grimoire_appendices != () && grimoire_appendices hasnt grimWitchAboutAppendices && player_nameChosen == true:
+            -> witch_about_appendices
 
-    //Abilitazione/disabilitazione notifiche
-    - notification_notificationCounter >= notification_notificationCounterChoiceProposal && grimoire_witch hasnt grimWitchNotificationChoice && frog_nameDiscovered == true:
-        -> witch_notification_choice
+        //Abilitazione/disabilitazione notifiche
+        - notification_notificationCounter >= notification_notificationCounterChoiceProposal && grimoire_witch hasnt grimWitchNotificationChoice && frog_nameDiscovered == true:
+            -> witch_notification_choice
 
-}
+        //Invito a trovarsi in cucina
+        - grimoire_witch has grimWitchMolotovFour && grimoire_witch hasnt grimWitchMeetMeAthTheKitchen:
+            -> witch_meet_me_at_the_kitchen
+    }
 
 
 
