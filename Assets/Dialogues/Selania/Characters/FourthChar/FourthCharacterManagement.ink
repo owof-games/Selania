@@ -27,6 +27,9 @@
         //Variabile per il tempo di attesa tra una lettera e l'altra
         VAR fourthChar_mailPause = 0
         VAR fourthChar_mailPauseDuration = 5
+        //Gestione lettura Grimorio
+        VAR fourthIsReadingGrimoire = 0
+        VAR fourthIsReadingGrimoireMAX = 10
 
     //Lista degli elementi che apprezza
         VAR fourthChar_coolElements = (airC, waterC, earthC, aetherC, fireC)
@@ -194,8 +197,6 @@
             ~ fourthCharBlockedSigil = true
 
     }
-
-
 
 
 //Funzione per aggiornare gli elementi che apprezza o non apprezza Nonna, e il moltiplicatore

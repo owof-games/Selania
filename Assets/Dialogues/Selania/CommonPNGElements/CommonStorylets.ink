@@ -1681,6 +1681,8 @@
                 
                 //Blocco del grimorio
                 ~ grimoire_isEnabled = false
+                //Attivazione del contatore per la restituzione del Grimorio
+                ~ fourthIsReadingGrimoire = fourthIsReadingGrimoireMAX
         -
                                                                         
         

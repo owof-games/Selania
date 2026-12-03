@@ -435,6 +435,11 @@ VAR letters_doggoPause = false
                 ~ frog_commonStoryletsPause --
     }
 
+    //Tempo di lettura grimorio per Nonna
+    {
+        - fourthIsReadingGrimoire != 0:
+            ~ fourthIsReadingGrimoire --
+    }
 
 //Contatori della PG
 === function on_movement_PG_values()
