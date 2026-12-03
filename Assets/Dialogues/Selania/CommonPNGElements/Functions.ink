@@ -1305,13 +1305,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         {
             - dog_fourth_char && grimoire_fourthChar hasnt grimFourthCharDog:
                 ~ grimoire_fourthChar += grimFourthCharDog
-
-        }
-
-        {
-            - dog_fourth_char && grimoire_fourthChar hasnt grimFourthCharDog:
-                ~ grimoire_fourthChar += grimFourthCharDog
-
         }
 
         {

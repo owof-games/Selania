@@ -137,7 +137,7 @@
             AUTOMATICI
 
 *******************************************/
- //Storylets speciali First Character
+ //First Character
 {   
     //Cucina
         //Chitarra ha cucinato, e vediamo la scena del dono (a sé stessa)
@@ -161,7 +161,7 @@
             -> first_char_second_char_departure_comment        
 }
 
-//Storylets speciali Second Char
+//Second Character
 {
     //Lettura Riccio
         - are_two_entities_together(SecondCharacter, PG) && library_readStories has Lamia && grimoire_secondChar hasnt grimSecondCharNovel:
@@ -181,7 +181,7 @@
 
 }
 
-//Storylets speciali Third Char
+//Third Character
 {
     //Commento post incontro con la strega
     - grimoire_thirdChar has grimWitchThirdChar && grimoire_thirdChar hasnt grimWitchThirdCharFollowUp:
@@ -207,8 +207,22 @@
         -  are_two_entities_together(ThirdCharacter, PG) && firstChar_storyStatus == story_storyPostal && grimoire_thirdChar hasnt grimThirdCharFirstCharDepartureComment:    
             -> third_char_first_char_departure_comment             
 } 
-//Speciali Mentore
 
+
+//Fourth Character
+{
+    //Lettura Boccale
+        - are_two_entities_together(FourthCharacter, PG) && library_readStories has CeciliaFormicola && grimoire_fourthChar hasnt grimFourthCharNovel:
+            -> fourth_read_story_library
+
+    //(Primo?) sul cane    
+        - are_two_entities_together(FourthCharacter, PG) && grimoire_thirdChar has grimThirdCharLetterOne && grimoire_fourthChar hasnt grimFourthCharDog:
+            -> dog_fourth_char  
+}
+
+
+//Fifth Character
+//Come Mentore
     {
         //Meltdown
         - are_two_entities_together(Mentor, PG) && fifth_char_meltdown_countdown <= 0 and grimoire_fifthChar hasnt grimMentorMeltdown:
@@ -216,18 +230,20 @@
 
     }
 
-    //Gestione uovo dopo il meltdown
+//Come Mostro
+//Gestione uovo dopo il meltdown
     {
     - are_two_entities_together(FifthCharacterEggZero, PG) or are_two_entities_together(FifthCharacterEggOne, PG) or are_two_entities_together(FifthCharacterEggTwo, PG) or are_two_entities_together(FifthCharacterEggThree, PG) && grimoire_fifthChar has grimMentorMeltdown:
             -> fifth_char_egg_management
     }
 
-    //Mentore è in recovery ed entriamo in serra
+    //Mostro è in recovery ed entriamo in serra
     {    - are_two_entities_together(FifthCharacter, PG) && entity_location(PG) == Greenhouse && fifthChar_recovery > 0:
             -> fifth_char_first_steps
     }
 
-//Speciali della strega
+
+//Witch
 {
     //Apertura di tutti i sigilli
     - LIST_COUNT(story_endedStories) > 2 && grimoire_witch hasnt grimWitchAllSigilsOpened && grimoire_thirdChar has grimThirdCharLetterSeven: 
@@ -242,6 +258,8 @@
         -> witch_notification_choice
 
 }
+
+
 
 //Infine:
 //Check frase ansiosa di Mentore
