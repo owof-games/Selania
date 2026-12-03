@@ -22,6 +22,20 @@
 
         - are_two_entities_together (ThirdCharacter, PG) && are_two_entities_together(TheWitch, PG) && (grimoire_thirdChar hasnt grimWitchThirdChar or grimoire_witch has grimWitchThirdCharNo):
             -> the_witch_and_the_men
+
+        //Parte con Nonna
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimFourthCharOne && grimoire_fourthChar hasnt grimWitchMolotovOne:
+                -> witch_and_fourth_one
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovOne && grimoire_fourthChar hasnt grimWitchMolotovTwo:
+                -> witch_and_fourth_two
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovTwo && grimoire_fourthChar hasnt grimWitchMolotovThree:
+                -> witch_and_fourth_three
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(TheWitch, PG) && grimoire_fourthChar has grimWitchMolotovThree && grimoire_fourthChar hasnt grimWitchMolotovFour:
+                -> witch_and_fourth_four     
+
     
     //Tra PNG
         //Chiacchiere tra Riccio e Chitarra
@@ -34,7 +48,26 @@
 
         //Chiacchiere tra Chitarra e PNG3
         - are_two_entities_together(ThirdCharacter, PG) && are_two_entities_together(FirstCharacter, PG) && grimoire_firstChar hasnt grimFirstThirdChar && grimoire_thirdChar has grimThirdCharTwo:
-            -> third_first_chit_chat 
+            -> third_first_chit_chat
+
+        //Tra Nonna e Mostro    
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar hasnt grimMonsterMolotovOne:
+            -> fourth_and_fifth_one
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovOne && grimoire_fourthChar hasnt grimMonsterMolotovTwo:
+            -> fourth_and_fifth_two
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovTwo && grimoire_fourthChar hasnt grimMonsterMolotovThree:
+            -> fourth_and_fifth_three
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovThree && grimoire_fourthChar hasnt grimMonsterMolotovFour:
+            -> fourth_and_fifth_four
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovFour && grimoire_fourthChar hasnt grimMonsterMolotovFive:
+            -> fourth_and_fifth_five
+
+            - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(FifthCharacter, PG) && grimoire_fourthChar has grimMonsterMolotovFive && grimoire_fourthChar hasnt grimMonsterMolotovSix:
+            -> fourth_and_fifth_six
 
     
     //Con PNG e Mentore
@@ -87,7 +120,11 @@
         
         //Missione speciale Franco chiusa
         - are_two_entities_together(Franco, PG) && entity_location(PG) == Nest && nest_francoChosenSigil != () && franco_assign_special_mission_one_contents:
-            -> special_mission_one_closed 
+            -> special_mission_one_closed
+
+        //Scambio tra Nonna e Carla
+        - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(Carla, PG) && grimoire_fourthChar hasnt grimFourthCharCarla && grimoire_fourthChar has grimFourthCharOne:
+            -> fourth_Carla  
 
         //Fine demo
         - not ending_demo && LIST_COUNT(story_endedStories) == 2 && grimoire_thirdChar has grimThirdCharLetterEight:

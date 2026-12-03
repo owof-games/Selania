@@ -1640,3 +1640,287 @@
 
     -> second_char_closing_storylet ->
     ->->
+
+
+//Nonna e la strega
+=== witch_and_fourth_one ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> witch_closing_storylet ->
+        ->->
+
+=== witch_and_fourth_two ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> witch_closing_storylet ->
+        ->->
+
+=== witch_and_fourth_three ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> witch_closing_storylet ->
+        ->->
+
+
+=== witch_and_fourth_four ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> witch_closing_storylet ->
+        ->->
+
+//Nonna e Mostro
+=== fourth_and_fifth_one ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->
+
+=== fourth_and_fifth_two ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->
+
+=== fourth_and_fifth_three ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->
+
+=== fourth_and_fifth_four ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->
+
+=== fourth_and_fifth_five ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->
+
+=== fourth_and_fifth_six ===
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+
+        + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                    -> glyph_choice_manager(false, airC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? Da quali fondamenta parti?
+                    -> glyph_choice_manager(false, earthC)->
+                    
+            + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                    -> glyph_choice_manager(false, fireC)->
+
+            + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                    -> glyph_choice_manager(false, waterC)->
+
+            + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                -> glyph_choice_manager(false, aetherC)->
+            -
+        
+        -> fourth_char_closing_storylet ->
+        -> fifth_char_closing_storylet ->
+        ->->

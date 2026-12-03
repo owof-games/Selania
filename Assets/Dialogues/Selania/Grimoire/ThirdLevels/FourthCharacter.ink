@@ -44,10 +44,13 @@
 
     }
 
-
     {
         - grimoire_fourthChar has grimFourthCharKitchenAlone:
 
+    }
+
+    {
+        - grimoire_fourthChar has grimFourthCharCarla:
 
     }
 

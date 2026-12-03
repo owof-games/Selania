@@ -38,7 +38,7 @@ LIST grimoire_allElements =
     grimFrancoFirst, grimFrancoAllDocuments, grimFrancoSpecialMissionOneFeedback, grimFrancoThirdIngredientFailure,
 
 //Common Storylets
-    grimFirstSecondChar, grimFirstThirdChar, grimFirstCharMentor, grimFirstCharMentorAboutThirdChar, grimFirstCharFranco, grimSecondCharMentorOne, grimSecondCharMentorPeace, grimSecondThirdChar, grimSecondCharFranco, grimThirdCharFranco, grimThirdCharMentor, grimWitchThirdChar, grimWitchThirdCharNo, grimMentorFranco, grimMentorWitchOne, grimFourthFifthChar, grimFourthCharFranco, grimFifthCharFranco, grimMonsterMolotovOne, grimMonsterMolotovTwo, grimMonsterMolotovThree, grimMonsterMolotovFour, grimMonsterMolotovFive, grimMonsterMolotovSix, grimWitchMolotovOne, grimWitchMolotovTwo, grimWitchMolotovThree, grimWitchMolotovFour
+    grimFirstSecondChar, grimFirstThirdChar, grimFirstCharMentor, grimFirstCharMentorAboutThirdChar, grimFirstCharFranco, grimSecondCharMentorOne, grimSecondCharMentorPeace, grimSecondThirdChar, grimSecondCharFranco, grimThirdCharFranco, grimThirdCharMentor, grimWitchThirdChar, grimWitchThirdCharNo, grimMentorFranco, grimMentorWitchOne, grimFourthFifthChar, grimFourthCharFranco, grimFifthCharFranco, grimMonsterMolotovOne, grimMonsterMolotovTwo, grimMonsterMolotovThree, grimMonsterMolotovFour, grimMonsterMolotovFive, grimMonsterMolotovSix, grimWitchMolotovOne, grimWitchMolotovTwo, grimWitchMolotovThree, grimWitchMolotovFour, grimFourthCharCarla
 
 VAR grimoire_firstChar = ()
 VAR grimoire_secondChar = ()

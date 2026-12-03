@@ -1179,7 +1179,147 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
                             Storylets FourthCharacter
 
                         ********************************/
+        {
+            //Main storylets
+            - fourth_char_main_storylets.one && grimoire_fourthChar hasnt grimFourthCharOne:
+                ~ grimoire_fourthChar += grimFourthCharOne
+                //Aggiungiamo anche le presentazioni
+                ~ grimoire_fourthChar += grimFourthCharPresentation
+        }
 
+        {
+            - fourth_char_main_storylets.two && grimoire_fourthChar hasnt grimFourthCharTwo:
+                ~ grimoire_fourthChar += grimFourthCharTwo
+        }
+
+        {
+            - fourth_char_main_storylets.thirteen && grimoire_fourthChar hasnt grimFourthCharThirteen:
+                ~ grimoire_fourthChar += grimFourthCharThirteen
+        }
+
+        //Storylets condivisi
+        //Strega
+        {
+            - witch_and_fourth_one && grimoire_fourthChar hasnt grimWitchMolotovOne:
+                ~ grimoire_fourthChar += grimWitchMolotovOne  
+        }
+
+        {
+            - witch_and_fourth_two && grimoire_fourthChar hasnt grimWitchMolotovTwo:
+                ~ grimoire_fourthChar += grimWitchMolotovTwo     
+        }
+
+        {
+            - witch_and_fourth_three && grimoire_fourthChar hasnt grimWitchMolotovThree:
+                ~ grimoire_fourthChar += grimWitchMolotovThree
+        }
+
+        {
+            - witch_and_fourth_four && grimoire_fourthChar hasnt grimWitchMolotovFour:
+                ~ grimoire_fourthChar += grimWitchMolotovFour 
+        }
+
+        //Mostro
+
+        {
+            - fourth_and_fifth_one && grimoire_fourthChar hasnt grimMonsterMolotovOne:
+                ~ grimoire_fourthChar += grimMonsterMolotovOne  
+        }
+
+        {
+            - fourth_and_fifth_two && grimoire_fourthChar hasnt grimMonsterMolotovTwo:
+                ~ grimoire_fourthChar += grimMonsterMolotovTwo     
+        }
+
+        {
+            - fourth_and_fifth_three && grimoire_fourthChar hasnt grimMonsterMolotovThree:
+                ~ grimoire_fourthChar += grimMonsterMolotovThree
+        }
+
+        {
+            - fourth_and_fifth_four && grimoire_fourthChar hasnt grimMonsterMolotovFour:
+                ~ grimoire_fourthChar += grimMonsterMolotovFour 
+        }
+
+        {
+            - fourth_and_fifth_five && grimoire_fourthChar hasnt grimMonsterMolotovFive:
+                ~ grimoire_fourthChar += grimMonsterMolotovFive
+        }
+
+        {
+            - fourth_and_fifth_six && grimoire_fourthChar hasnt grimMonsterMolotovSix:
+                ~ grimoire_fourthChar += grimMonsterMolotovSix 
+        }
+
+        //Storylets legati alla cucina
+        {
+            - cooking_with_fourth_char.first_theme && grimoire_fourthChar hasnt grimFourthCharKitchenOne:
+                ~ grimoire_fourthChar += grimFourthCharKitchenOne  
+        }
+
+        {
+            - cooking_with_fourth_char.second_theme && grimoire_fourthChar hasnt grimFourthCharKitchenTwo:
+                ~ grimoire_fourthChar += grimFourthCharKitchenTwo     
+        }
+
+        {
+            - cooking_with_fourth_char.third_theme && grimoire_fourthChar hasnt grimFourthCharKitchenThree:
+                ~ grimoire_fourthChar += grimFourthCharKitchenThree
+        }
+
+        {
+            - cooking_with_fourth_char && grimoire_fourthChar hasnt grimFourthCharKitchenEnded:
+                ~ grimoire_fourthChar += grimFourthCharKitchenEnded 
+        }
+
+        {
+            - food_gift_fourth_char && grimoire_fourthChar hasnt grimFourthCharKitchenAlone:
+                ~ grimoire_fourthChar += grimFourthCharKitchenAlone                
+        }
+
+
+
+        //Riscrittura
+        {
+            - rewriting_proposal_fourth_character.confession && grimoire_fourthChar hasnt grimFourthCharProposal:
+                ~ grimoire_fourthChar += grimFourthCharProposal
+        }
+
+        {
+            - rewriting_proposal_fourth_character.close && grimoire_fourthChar hasnt grimFourthCharNewName:
+                ~ grimoire_fourthChar += grimFourthCharNewName
+        }
+
+        {
+            - rewriting_proposal_fourth_character.secret_ending && grimoire_fifthChar hasnt grimMentorFourthSecretEnding:
+                ~ grimoire_fifthChar += grimMentorFourthSecretEnding
+        }
+
+        //Storylets speciali
+
+        {
+            - fourth_read_story_library && grimoire_fourthChar hasnt grimFourthCharNovel:
+                ~ grimoire_fourthChar += grimFourthCharNovel
+        }
+
+        {
+            - dog_fourth_char && grimoire_fourthChar hasnt grimFourthCharDog:
+                ~ grimoire_fourthChar += grimFourthCharDog
+
+        }
+
+        {
+            - dog_fourth_char && grimoire_fourthChar hasnt grimFourthCharDog:
+                ~ grimoire_fourthChar += grimFourthCharDog
+
+        }
+
+        {
+            - fourth_Carla && grimoire_fourthChar hasnt grimFourthCharCarla:
+                ~ grimoire_fourthChar += grimFourthCharCarla
+        } 
+
+        
                         /******************************
 
                             Storylets FifthCharacter
@@ -1226,7 +1366,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         }    
         
         {
-    
             - knowing_mentor_character.one && grimoire_fifthChar hasnt grimMentorOne:
                 ~ grimoire_fifthChar += grimMentorOne
         }
@@ -1323,7 +1462,6 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         }
 
         //Main storylets come Mostro
-
         {
     
             - fifth_char_main_storylets.one && grimoire_fifthChar hasnt grimFifthCharOne:
@@ -1358,6 +1496,40 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
             - fifth_char_main_storylets.six && grimoire_fifthChar hasnt grimFifthCharSix:
                 ~ grimoire_fifthChar += grimFifthCharSix
         }
+
+        //Condivisi con Nonna
+        {
+            - fourth_and_fifth_one && grimoire_fifthChar hasnt grimMonsterMolotovOne:
+                ~ grimoire_fifthChar += grimMonsterMolotovOne  
+        }
+
+        {
+            - fourth_and_fifth_two && grimoire_fifthChar hasnt grimMonsterMolotovTwo:
+                ~ grimoire_fifthChar += grimMonsterMolotovTwo     
+        }
+
+        {
+            - fourth_and_fifth_three && grimoire_fifthChar hasnt grimMonsterMolotovThree:
+                ~ grimoire_fifthChar += grimMonsterMolotovThree
+        }
+
+        {
+            - fourth_and_fifth_four && grimoire_fifthChar hasnt grimMonsterMolotovFour:
+                ~ grimoire_fifthChar += grimMonsterMolotovFour 
+        }
+
+        {
+            - fourth_and_fifth_five && grimoire_fifthChar hasnt grimMonsterMolotovFive:
+                ~ grimoire_fifthChar += grimMonsterMolotovFive
+        }
+
+        {
+            - fourth_and_fifth_six && grimoire_fifthChar hasnt grimMonsterMolotovSix:
+                ~ grimoire_fifthChar += grimMonsterMolotovSix 
+        }
+
+
+
 
                         /******************************
 
