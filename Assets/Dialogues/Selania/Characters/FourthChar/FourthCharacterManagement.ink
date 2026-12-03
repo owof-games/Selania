@@ -58,6 +58,8 @@
     //Utilizzo dei sigilli
     VAR fourthChar_usedSigil = 0
     VAR fourthChar_usedSigilsTracking = ()
+    //Blocco di Altare
+    VAR fourthCharBlockedSigil = false
 
     //Moltiplicatore per la riscrittura
     VAR fourthChar_glyphVariation = 2
@@ -180,6 +182,19 @@
                                                                     Ed è figa come cosa.
                                                                     Talco continua a mancarmi, ma con te mi sento come se fossimo parte da sempre della stessa band.
         }
+
+
+
+=== function fourthChar_blocking_Altar_sigil()
+    {
+        - glyph_actualActiveSigil == AetherEarthAir && are_two_entities_together(FourthCharacter, PG):
+            Nonna ci disattiva il sigillo
+            ~ glyph_actualActiveSigil = ()
+            ~ glyph_usedSigils += AetherEarthAir
+            ~ fourthCharBlockedSigil = true
+
+    }
+
 
 
 

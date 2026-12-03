@@ -58,7 +58,9 @@
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
-    
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
         {charTag(FourthCharacter, "neutral")}:           Frase.
@@ -107,7 +109,9 @@
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
-        
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()    
 
             {charTag(PG, "neutral")}:               Frase    
 
@@ -150,6 +154,9 @@
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
             {charTag(PG, "neutral")}:               Frase    
@@ -195,6 +202,8 @@
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
         
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
             {charTag(PG, "neutral")}:               Frase    
 
@@ -233,9 +242,12 @@
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
         
 
-        {charTag(PG, "neutral")}:      credo di aver compreso quale sia il tuo blocco, perché sei qui.
+        {charTag(PG, "neutral")}:           credo di aver compreso quale sia il tuo blocco, perché sei qui.
             
         //Check per commento strega
         -> rewriting_witch_feedback(endR) ->     

@@ -8,6 +8,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
         {charTag(FifthCharacter, "quiet")}:             Dissi che i fiori li avrei comprati io.
                                                         Luba aveva già il suo daffare, e poi era la mattinata era ancora fresca, e la luce così dorata.
@@ -70,6 +72,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
 
         {charTag(FifthCharacter, "quiet")}:             
@@ -103,6 +107,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
 
         {charTag(FifthCharacter, "quiet")}:       Frase
@@ -138,6 +144,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
         
         {charTag(FifthCharacter, "quiet")}:       Frase
@@ -169,6 +177,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
         
 
@@ -202,6 +212,8 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
     
 
         {charTag(FifthCharacter, "quiet")}:       Frase

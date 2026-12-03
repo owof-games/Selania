@@ -1223,9 +1223,10 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         }
 
         {
-            - fourth_about_the_Coven && grimoire_fourthChar hasnt grimFourthCharThirteen:
-                ~ grimoire_fourthChar += grimFourthCharThirteen
+            - fourth_a_sigil && grimoire_fourthChar hasnt grimFourthASigil:
+                ~ grimoire_fourthChar += grimFourthASigil
         }
+
 
         //Storylets legati alla cucina
         {

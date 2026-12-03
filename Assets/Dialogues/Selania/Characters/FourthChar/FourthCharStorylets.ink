@@ -9,6 +9,10 @@
 
         //Aggiungiamo a lista list_currentActors
         ~ list_currentActors += FourthCharacter
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
+
     
         {charTag(FourthCharacter, "frustrated")}:                       Ma vedi tu se per quello scemo di un cane mi tocca farmi i chilometri a piedi, con le gambe che mi ritrovo.
         {charTag(FourthCharacter, "neutral")}:                          Non è che l'hai vista tu?
@@ -93,6 +97,9 @@
 
         //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FourthCharacter
+            
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()    
     
 
         {charTag(FourthCharacter, "neutral")}:      Frase

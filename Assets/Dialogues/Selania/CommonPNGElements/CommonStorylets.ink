@@ -1261,7 +1261,7 @@
                 {charTag(Franco, "neutral")}:                           È mio sacro dovere proteggerli tutti dai pescatori!
                                                                                 E da zio Gracco.
                 }                                                                  
-         {charTag(ThirdCharacter, "neutral")}:                                  Sai pescare, fratellino?
+        {charTag(ThirdCharacter, "neutral")}:                                  Sai pescare, fratellino?
         {charTag(SecondCharacter, "neutral")}:                                  No.
         {charTag(ThirdCharacter, "jester")}:                                    Sei proprio un ragazzo di città.
         {charTag(SecondCharacter, "neutral")}:                                  Io sto in periferia, non in città.
@@ -1649,7 +1649,11 @@
         ~ temp charNameThree = translator(thirdChar_ActualName)
         ~ temp charNameFour = translator(fourthChar_ActualName)
         ~ temp charNameFive = translator(fifthChar_ActualName)
-
+        
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
+        //Aggiungiamo a lista list_currentActors
+            ~ list_currentActors += FourthCharacter
 
         + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->
@@ -1691,6 +1695,11 @@
         ~ temp charNameFour = translator(fourthChar_ActualName)
         ~ temp charNameFive = translator(fifthChar_ActualName)
 
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
+        //Aggiungiamo a lista list_currentActors
+            ~ list_currentActors += FourthCharacter
+
 
         + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->
@@ -1718,6 +1727,11 @@
         ~ temp charNameThree = translator(thirdChar_ActualName)
         ~ temp charNameFour = translator(fourthChar_ActualName)
         ~ temp charNameFive = translator(fifthChar_ActualName)
+
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
+        //Aggiungiamo a lista list_currentActors
+            ~ list_currentActors += FourthCharacter
 
 
         + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
@@ -1747,7 +1761,11 @@
         ~ temp charNameThree = translator(thirdChar_ActualName)
         ~ temp charNameFour = translator(fourthChar_ActualName)
         ~ temp charNameFive = translator(fifthChar_ActualName)
-
+        
+        //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
+        //Aggiungiamo a lista list_currentActors
+            ~ list_currentActors += FourthCharacter
 
         + \ {charTag(PG, "neutral")}:                   Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->

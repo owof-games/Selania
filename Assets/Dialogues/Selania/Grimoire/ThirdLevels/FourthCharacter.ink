@@ -53,6 +53,13 @@
         - grimoire_fourthChar has grimFourthCharCarla:
 
     }
+    
+    {
+        - grimoire_fourthChar has grimFourthASigil:
+        
+
+    }
+
 
     //Storylets condivisi
     //Con Selanìa

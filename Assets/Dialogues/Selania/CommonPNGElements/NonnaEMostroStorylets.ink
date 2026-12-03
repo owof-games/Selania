@@ -8,6 +8,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase
@@ -42,6 +44,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase
@@ -76,6 +80,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase
@@ -110,6 +116,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase
@@ -145,6 +153,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase
@@ -179,6 +189,8 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
             ~ list_currentActors += FourthCharacter
+            //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()
 
 
     {charTag(FifthCharacter, "quiet")}:                     Frase

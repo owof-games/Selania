@@ -220,8 +220,13 @@
                 -> dog_fourth_char
         
         //Restituzione grimorio
-            - are_two_entities_together(FourthCharacter, PG) && witch_and_fourth_one.yes && grimoire_isEnabled = false:
+            - are_two_entities_together(FourthCharacter, PG) && witch_and_fourth_one.yes && grimoire_isEnabled == false:
                 -> fourth_about_the_Coven
+
+        //Commento su sigillo che ha bloccato
+            - are_two_entities_together(FourthCharacter, PG) && fourthCharBlockedSigil == true && grimoire hasnt grimFourthASigil:
+                -> fourth_a_sigil
+
     }
 
 

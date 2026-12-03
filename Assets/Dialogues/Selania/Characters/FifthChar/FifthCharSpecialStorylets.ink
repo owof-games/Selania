@@ -7,6 +7,9 @@
             //Aggiungiamo a lista list_currentActors
             ~ list_currentActors += FifthCharacter
 
+            //Check per bloccare il sigillo Altare
+                ~ fourthChar_blocking_Altar_sigil()
+
     {charTag(FifthCharacter, "neutral")}:       Racconto letto in biblioteca.
     A racconto scelto, cambia anche logica in Special Storylets
     - 
