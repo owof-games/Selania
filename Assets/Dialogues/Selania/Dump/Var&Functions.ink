@@ -31,7 +31,7 @@ VAR listDumpCharActivators = ()
     }
 
     {
-        - grimoire_fourthChar has grimFourthCharTwelve && listDumpCharActivators hasnt FourthCharacter:
+        - grimoire_fourthChar has grimFourthCharThirteen && listDumpCharActivators hasnt FourthCharacter:
             ~ listDumpGraphics ++
             ~ listDumpCharActivators += FourthCharacter
             {debug: il valore di grimoire_fourthChar ha grimFourthCharTwelve {grimoire_fourthChar}, e per questo ho aumentato il valore di listDumpGraphics e aggiunto FourthCharacter a listDumpCharActivators. listDumpGraphics contiene {listDumpGraphics}, mentre listDumpCharActivators contiene {listDumpCharActivators}}

@@ -32,8 +32,8 @@
     - (top)
     {charTag(PG, "neutral")}:      In particolare, ripensando alle nostre conversazioni, mi farebbe piacere parlare di più...
         {
-            - grimoire_fourthChar hasnt grimFourthCharNine:
-                {charTag(TheWitch, witch_state())}:   <i>{charNameTwo} ha ancora spunti di conversazione da offrire a {player_name}, se {player_name} deciderà di parlarle ancora un po'.
+            - grimoire_fourthChar hasnt grimMonsterMolotovThree && grimoire_fourthChar hasnt grimWitchMolotovThree:
+                {charTag(TheWitch, witch_state())}:   <i>{charNameFour} ha ancora spunti di conversazione da offrire a {player_name}, se {player_name} deciderà di parlarle ancora un po'.
         }
         
         + \ {charTag(PG, "neutral")}:         Dei rapporti che hai  le persone che ti sono care.
@@ -42,13 +42,13 @@
                 -> kitchen_moon_feedback -> 
                 -> first_theme
                 
-        + {grimoire_fourthChar has grimFourthCharFive}\ {charTag(PG, "neutral")}:        Del bisogno di fare qualcosa che salvi il mondo.
+        + {grimoire_fourthChar has grimWitchMolotovThree}\ {charTag(PG, "neutral")}:        Del bisogno di fare qualcosa che salvi il mondo.
                 ~ cooking_animations_on()
                 ~ storage_glyphs(FourthCharacter)
                 -> kitchen_moon_feedback -> 
                 -> second_theme
   
-        + {grimoire_fourthChar has grimFourthCharNine}\ {charTag(PG, "neutral")}:         Della tua creatività.
+        + {grimoire_fourthChar has grimMonsterMolotovThree}\ {charTag(PG, "neutral")}:         Della tua creatività.
                 ~ cooking_animations_on()
                 ~ storage_glyphs(FourthCharacter)
                 -> kitchen_moon_feedback -> 

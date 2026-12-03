@@ -12,7 +12,7 @@
         //Ordine di conclusione della riscrittura (prima storia conclusa, seconda storia conclusa)
         VAR fourthChar_storyEndingPosition = ()
         //Quantità di storylets letti dalla giocatrice prima di accedere alla riscrittura
-        VAR fourthChar_minStoryletsForRewriting = grimFourthCharNine
+        VAR fourthChar_minStoryletsForRewriting = grimWitchMolotovFour
         //Abbiamo l'info speciale su Mentore? Se le condizioni sono corrette, viene messa su true dalla funzione inkLevel(Character)
         VAR fourthChar_specialEvent = false
         //Conteggio totale delle scelte prese con la PNG

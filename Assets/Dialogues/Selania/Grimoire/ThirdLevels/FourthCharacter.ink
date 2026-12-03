@@ -27,54 +27,11 @@
     }
 
     {
-        - grimoire_fourthChar has grimFourthCharThree:
+        - grimoire_fourthChar has grimFourthCharThirteen:
 
     }
 
-    {
-        - grimoire_fourthChar has grimFourthCharFour:
-
-    } 
-
-    {
-        - grimoire_fourthChar has grimFourthCharFive:
-
-    } 
-
-    {
-        - grimoire_fourthChar has grimFourthCharSix:
-
-    }
-
-    {
-        - grimoire_fourthChar has grimFourthCharSeven:
- 
-    } 
-
-    {
-        - grimoire_fourthChar has grimFourthCharEight:
-
-    }
-
-    {
-        - grimoire_fourthChar has grimFourthCharNine:
- 
-    }
-
-    {
-        - grimoire_fourthChar has grimFourthCharTen:
-
-    }
-
-    {
-        - grimoire_fourthChar has grimFourthCharEleven:
-
-    }
     
-    {
-        - grimoire_fourthChar has grimFourthCharTwelve:
-
-    }
     
     //Storylets speciali
     {
@@ -87,10 +44,6 @@
 
     }
 
-    // {
-    //     - grimoire_fourthChar has grimFourthOpenNest:
-
-    // }
 
     {
         - grimoire_fourthChar has grimFourthCharKitchenAlone:
@@ -98,7 +51,30 @@
 
     }
 
-    //Storylets condivisi DA INSERIRE
+    //Storylets condivisi
+    //Con Selanìa
+    {
+        - grimoire_fourthChar has grimWitchMolotovOne:
+            ~ grimWitchMolotovOne_text()
+    }
+
+    {
+        - grimoire_fourthChar has grimWitchMolotovTwo:
+            ~ grimWitchMolotovTwo_text()
+    }
+
+    {
+        - grimoire_fourthChar has grimWitchMolotovThree:
+            ~ grimWitchMolotovThree_text()
+    }
+
+    {
+        - grimoire_fourthChar has grimWitchMolotovFour:
+            ~ grimWitchMolotovFour_text()
+    }
+
+
+    //Con Mostro
     {
         - grimoire_fourthChar has grimMonsterMolotovOne:
             ~ grimMonsterMolotovOne_text()

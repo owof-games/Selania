@@ -81,11 +81,11 @@
     
     - FourthCharacter:
         {   
-            - grimoire_fourthChar hasnt grimFourthCharFour:
+            - grimoire_fourthChar hasnt grimFourthCharTwo:
                 ~ return ""
             
             - fourthChar_ActualName has NonnaMolotov:
-                ~ return "frase"
+                ~ return "Fiamme vivaci ma poca benzina"
 
             - fourthChar_ActualName has Orso:
                 ~ return "frase"

@@ -1381,13 +1381,13 @@
 
                 TODO: Commento diverso da parte della strega su GM a seconda dello stato della storia
                 {//Storylet temporaneo, da sistemare poi a personaggia scritta.
-                - fourthChar_storyStatus == story_storyNotStarted && grimoire_fourthChar hasnt grimFourthCharThree:
+                - fourthChar_storyStatus == story_storyNotStarted && grimoire_fourthChar hasnt grimThirdCharThree:
                 {charTag(TheWitch, witch_state())}:             <i>G.M.</i>
                                                                 <i>Che cose strane fa la magia.</i>
                                                                 <i>Non sentivamo quel nome da così tanto.</i>
                                                                 <i>E ora è ovunque.</i>
                 
-                - fourthChar_storyStatus == story_storyNotStarted && grimoire_fourthChar has grimFourthCharThree:
+                - fourthChar_storyStatus == story_storyNotStarted && grimoire_fourthChar has grimThirdCharThree:
                 {charTag(TheWitch, witch_state())}:             <i>G.M.</i>
                                                                 <i>Il nome in codice di {charNameFour}</i>
                                                                 <i>Chissà se {charNameFour} sarebbe felice di sapere che qualcuno la considera una supereroina</i>
