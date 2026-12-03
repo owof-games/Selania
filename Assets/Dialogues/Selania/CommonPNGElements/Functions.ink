@@ -1223,7 +1223,7 @@ LIST rewritingPoints = oneR, twoR, threeR, fourR, endR
         }
 
         {
-            - fourth_char_main_storylets.thirteen && grimoire_fourthChar hasnt grimFourthCharThirteen:
+            - fourth_about_the_Coven && grimoire_fourthChar hasnt grimFourthCharThirteen:
                 ~ grimoire_fourthChar += grimFourthCharThirteen
         }
 

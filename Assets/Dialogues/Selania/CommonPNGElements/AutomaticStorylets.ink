@@ -221,7 +221,7 @@
         
         //Restituzione grimorio
             - are_two_entities_together(FourthCharacter, PG) && witch_and_fourth_one.yes && grimoire_isEnabled = false:
-                -> fourth_char_main_storylets.thirteen
+                -> fourth_about_the_Coven
     }
 
 
