@@ -1666,6 +1666,19 @@
             + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
                 -> glyph_choice_manager(false, aetherC)->
             -
+
+        {charTag(FourthCharacter, "melanchonic")}:                      Mi presteresti per un poco quel libro?
+                                                                        Voglio sapere cosa ne è stato delle altre.
+        + (no) \ {charTag(PG, "neutral")}:                   No.
+                {charTag(FourthCharacter, "melanchonic")}:              Immagino sia meglio così, il passato è passato.
+        
+        + (yes) \ {charTag(PG, "neutral")}:                   Sì.
+                {charTag(FourthCharacter, "neutral")}:                  Grazie mille {player_name}.
+                
+                //Blocco del grimorio
+                ~ grimoire_isEnabled = false
+        -
+                                                                        
         
         -> fourth_char_closing_storylet ->
         -> witch_closing_storylet ->

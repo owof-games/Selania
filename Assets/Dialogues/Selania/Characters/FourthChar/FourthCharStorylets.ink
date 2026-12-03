@@ -145,6 +145,9 @@
             + \ {charTag(PG, "neutral")}:         Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
                     -> glyph_choice_manager(false, aetherC)->
         - 
+        {charTag(FourthCharacter, "neutral")}:       Comunque tieni, e grazie.
+             //Sblocco del grimorio
+                ~ grimoire_isEnabled = true
 
             -> fourth_char_closing_storylet ->
             -> options_fourth_character   

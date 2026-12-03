@@ -211,13 +211,17 @@
 
 //Fourth Character
     {
-        //Lettura Boccale
+        //Lettura Nonna
             - are_two_entities_together(FourthCharacter, PG) && library_readStories has CeciliaFormicola && grimoire_fourthChar hasnt grimFourthCharNovel:
                 -> fourth_read_story_library
 
         //(Primo?) sul cane    
             - are_two_entities_together(FourthCharacter, PG) && grimoire_thirdChar has grimThirdCharLetterOne && grimoire_fourthChar hasnt grimFourthCharDog:
-                -> dog_fourth_char  
+                -> dog_fourth_char
+        
+        //Restituzione grimorio
+            - are_two_entities_together(FourthCharacter, PG) && witch_and_fourth_one.yes && grimoire_isEnabled = false:
+                -> fourth_char_main_storylets.thirteen
     }
 
 

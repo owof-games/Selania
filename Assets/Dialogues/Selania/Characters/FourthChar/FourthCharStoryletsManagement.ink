@@ -8,9 +8,6 @@
         - grimoire_fourthChar hasnt grimFourthCharTwo:
             -> fourth_char_main_storylets.two
             
-        - grimoire_fourthChar hasnt grimFourthCharThirteen:
-            -> fourth_char_main_storylets.thirteen
-            
         - else:
             -> fourth_character_opinions
     }
