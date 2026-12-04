@@ -107,22 +107,23 @@
         ~ fourthChar_blocking_Altar_sigil()    
     
 
-        {charTag(FourthCharacter, "neutral")}:                          E io che credevo che niente mi avrebbe più sorpreso.
-                                                                        Vieni qui {player_name}, e fai raccontare a questa vecchiaccia una storia.
-                                                                        C'è stato un momento in cui non mi chiamavano {charNameFour}, ma Giovane Molotov.
-                                                                        Perché son sempre stata una che si accende subito, ma non sono sempre stata vecchia.
-                                                                        E all'epoca ero ancora convinta di essere un ragazzo.
-                                                                        Ho sempre avuto il pallino per alcune cose: menare i fasci, far incazzare i più grandi, e la magia.
+        {charTag(FourthCharacter, "gossip")}:                           E io che credevo che niente mi avrebbe più sorpreso.
+        {charTag(FourthCharacter, "verbose")}:                          Vieni qui {player_name}, e fai raccontare a questa vecchiaccia una storia.
+        {charTag(FourthCharacter, "neutral")}:                          C'è stato un momento in cui non mi chiamavano {charNameFour}, ma Giovane Molotov.
+                                                                        Perché son sempre stata una che si accende subito, ma nemmeno io sono sempre stata una vecchia.
+        {charTag(FourthCharacter, "gossip")}:                           E all'epoca ero ancora convinta di essere un ragazzo.
+        {charTag(FourthCharacter, "neutral")}:                          Ho sempre avuto il pallino per alcune cose: menare i fasci, far incazzare i più grandi, e la magia.
                                                                         E così sono finita a sedici anni in una congrega di streghe.
-                                                                        Non erano tutte contente di avere un ragazzo tra loro ma Olivia.
+        {charTag(FourthCharacter, "frustrated")}:                       Non erano tutte contente di avere un ragazzo tra loro.
+        {charTag(FourthCharacter, "neutral")}:                          Ma Olivia.
                                                                         Anzi: Olivia De Jour.
-                                                                        Ci teneva a quel <i>De Jour</i>, non perché fosse vanitosa, cosa che era, ma perché finalmente poteva essere donna anche di giorno, e non solo quando esercitava l'onesta professione.
-                                                                        Ecco, Olivia si è battuta a lungo per avermi nel gruppo.
-                                                                        C'aveva visto giusto la vecchia travestita, pace all'anima sua.
-                                                                        Ed era il '71, no, il '72, perché c'ero per la ribellione di Bologna e le grandi occupazioni.
+        {charTag(FourthCharacter, "gossip")}:                           Ci teneva a quel <i>De Jour</i>, non perché fosse vanitosa, cosa che era, ma perché finalmente poteva essere donna anche di giorno, e non solo quando esercitava l'onesta professione.
+        {charTag(FourthCharacter, "neutral")}:                          Ecco, Olivia si è battuta a lungo per avermi nel gruppo.
+        {charTag(FourthCharacter, "gossip")}:                           C'aveva visto giusto la vecchia travestita, pace all'anima sua.
+        {charTag(FourthCharacter, "neutral")}:                          Ed era il '71, no, il '72, perché c'ero per la ribellione di Bologna e le grandi occupazioni.
                                                                         Il '72 siamo tutte demoralizzate fino a quando <i>quella là</i> non prende me, Olivia, la Katia, che mi odiava, e quella sciroccata della Wilma e ci dice che forse c'è un posto.
                                                                         Un posto dove c'è tutto il potere che ci serve per sbarazzarci dei fasci.
-                                                                        E tu che hai quindici anni e già le balle piene delle squadrette pagate da Confindustria, cosa avresti fatto tu {player_name} davanti a una proposta del genere?
+        {charTag(FourthCharacter, "verbose")}:                          E tu che hai quindici anni e già le balle piene delle squadrette pagate da Confindustria, cosa avresti fatto tu {player_name} davanti a una proposta del genere?
         
             + \ {charTag(PG, "neutral")}:                               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->
@@ -139,27 +140,32 @@
             + \ {charTag(PG, "neutral")}:                               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
                 -> glyph_choice_manager(false, aetherC)->
             - 
-                                                                        Detto tra noi non ero così convinto all'epoca di andare a caccia di Narnia, soprattutto guidate da <i>quella là</i>.
-                                                                        No, qui sto mentendo: all'epoca avevo una cotta enorme per <i>quella là</i>.
-                                                                        Che è la cosa che m'ha cacciato più nei casini, managgia al pipo.
-                                                                        Però per lo più volevo restare con Olivia: dopo che mi è morta la nonna è stata una seconda madre per me, migliore di quella stronza da cui ero scappato.
-                                                                        Ci siamo conosciute mentre lavoravo in una conceria verso San Miniato, e mi ha praticamente adottata.
+        {charTag(FourthCharacter, "melanchonic")}:                      Detto tra noi non ero così convinto all'epoca di andare a caccia di Narnia.
+        {charTag(FourthCharacter, "frustrated")}:                       Soprattutto guidate da <i>quella là</i>.
+        {charTag(FourthCharacter, "neutral")}:                          No, qui sto mentendo: all'epoca avevo una cotta enorme per <i>quella là</i>.
+        {charTag(FourthCharacter, "frustrated")}:                       Che è la cosa che m'ha cacciato più nei casini, managgia al pipo.
+        {charTag(FourthCharacter, "melanchonic")}:                      Però per lo più volevo restare con Olivia: dopo che mi è morta la nonna è stata una seconda madre per me, migliore di quella stronza da cui ero scappato.
+        {charTag(FourthCharacter, "neutral")}:                          Ci siamo conosciute mentre lavoravo in una conceria verso San Miniato, e mi ha praticamente adottata.
                                                                         Per questo l'ho seguita prima a Bologna, dove ha cercato di rimandarmi a scuola, e poi in quella missione magica.
-                                                                        E mi sto già perdendo, mannaggia alla mia testaccia.
-                                                                        Invecchiare è una cosa complicata, {player_name}!
-                                                                        E tu ti starai dicendo: perché 'sta vecchia rincoglionita mi sta a parlare di concerie e trans e magia?
-                                                                        Perché a questa vecchia non piacciono le cose che non cambiano.
-                                                                        C'è proprio qualcosa di sbagliato quando una cosa non cambia, è innaturale.
-                                                                        Non cambia questo Paese di merda, perché sono passati cinquant'anni e stiamo ancora a lottare per le stesse cose, e sono stanca.
-                                                                        E non è cambiato per niente questo posto.
-                                                                        La stessa serra in cui passava le ore Katia.
-                                                                        Gli stessi libri in cui si perdeva Wilma.
-                                                                        La cucina di Olivia.
-                                                                        Ci sono piccoli dettagli in giro che sono diversi, non sono se sono cose che hai messo tu.
+        {charTag(FourthCharacter, "frustrated")}:                       E mi sto già perdendo, mannaggia alla mia testaccia.
+        {charTag(FourthCharacter, "melanchonic")}:                      Invecchiare è una cosa complicata, {player_name}!
+        {charTag(FourthCharacter, "neutral")}:                          E tu ti starai dicendo: perché 'sta vecchia rincoglionita mi sta a parlare di concerie e trans e magia?
+        {charTag(FourthCharacter, "frustrated")}:                       Perché a questa vecchia non piacciono le cose che non cambiano.
+        {charTag(FourthCharacter, "neutral")}:                          C'è proprio qualcosa di sbagliato quando una cosa non cambia, è innaturale.
+        {charTag(FourthCharacter, "frustrated")}:                       Non cambia questo Paese di merda, perché sono passati cinquant'anni e stiamo ancora a lottare per le stesse cose, e sono stanca.
+        {charTag(FourthCharacter, "neutral")}:                          E non è cambiato per niente questo posto.
+        {charTag(FourthCharacter, "gossip")}:                           La stessa serra in cui passava le ore Katia.
+        {charTag(FourthCharacter, "verbose")}:                          Gli stessi libri in cui si perdeva Wilma.
+        {charTag(FourthCharacter, "melanchonic")}:                      La cucina di Olivia.
+        {charTag(FourthCharacter, "neutral")}:                          Ci sono piccoli dettagli in giro che sono diversi, non sono se sono cose che hai messo tu.
                                                                         Ma per il resto è tutto uguale.
-                                                                        E sono sicura che c'è lo zampino di <i>quella là</i>.
+                                                                        Tutto fermo.
+                                                                        Tutto immutato.
+                                                                        Da cinquant'anni.
+                                                                        Persino Franco.
+        {charTag(FourthCharacter, "frustrated")}:                       E sono sicura che c'è lo zampino di <i>quella là</i>.
                                                                         E la devo trovare.
-                                                                        Selanìa.
+        {charTag(FourthCharacter, "melanchonic")}:                      Selanìa.
 
             -> fourth_char_closing_storylet ->
             -> options_fourth_character
