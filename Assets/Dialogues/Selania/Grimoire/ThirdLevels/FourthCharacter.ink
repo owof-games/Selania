@@ -44,7 +44,9 @@
 
     {
         - grimoire_fourthChar has grimFourthCharThirteen:
-
+        {charNameFour} ha parlato del passato. E il passato ci affatica. Il nostro passato è ora, sempre, domani.
+        E le persone che lo popolano, non ci sono più.
+        E noi viviamo in una bugia.
     }
 
     
