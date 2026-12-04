@@ -17,7 +17,7 @@
         {charTag(FourthCharacter, "frustrated")}:                       Ma vedi tu se per quella scema di una cagna mi tocca farmi i chilometri a piedi, con le gambe che mi ritrovo.
         {charTag(FourthCharacter, "neutral")}:                          Non è che l'hai vista tu?
                                                                         Una bestiaccia alta uno sputo che si crede un alano, una smorfiosetta disobbidiente.
-        {charTag(FourthCharacter, "melanchonic")}:                      Come diavolo l'ha tirata su Fabio, quella lì.
+        {charTag(FourthCharacter, "melanchonic")}:                      Come diavolo l'ha tirata su il Fabio, quella lì.
             
             + \ {charTag(PG, "neutral")}:                               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->

@@ -8,21 +8,37 @@
     ~ temp charNameFive = translator(fifthChar_ActualName)
 
     {
-    - grimoire_fourthChar != (): 
+    - grimoire_fourthChar != ():
+        {
+        - grimoire_fourthChar has grimFourthCharOne:
         <b>Lista delle persone importanti per {charNameFour}</b>
-        <i>Dona</i>: la ex di {charNameFour}.
-        <i>Il Poggi</i>: il migliore amico di {charNameFour}.  
+        <i>Perla</i>: condivide la baita con {charNameFour}.
+        <i>Pino</i>: compagno di Perla.
+        <i>Massimiliano</i>: nipote di {charNameFour}.
+        }
+
+        {
+        - grimoire_fourthChar has grimFourthCharTwo:
+        <i>Olivia De Jour</i>: defunta amica e compagna di congrega di {charNameFour}.
+        <i>Katia</i>: ex compagna di congrega di {charNameFour}.
+        <i>Wilma</i>: ex compagna di congrega di {charNameFour}.
+        <i>Lucina</i>: nonna defunta di {charNameFour}.
+        <i><s>Selanìa</i>: ex compagna di congrega di {charNameFour}.</s>
+        }
     }
+    TODO: modificare la descrizione di Selanìa quando chiudono la loro storia? 
 
     //Main story
     {
         - grimoire_fourthChar has grimFourthCharOne:
         <b>Appunti dalle conversazioni</b>
+        {player_name} ha conosciuto {charNameFour}, che è alla ricerca di Ursula, un cane. {charNameFour} vuole tornare di fretta alla baita dove vive con Perla, un'amica che vuole a tutti i costi sposarsi. {charNameFour} ha parlato a {player_name} anche del nipote, Massimiliano, che studia alla Bocconi e che per {charNameFour} non è molto brillante. {charNameFour} è frustrata dalle opinioni politiche di Massimiliano, perché {charNameFour} ha passato la vita a lottare per un mondo molto diverso, e migliore, per tutte le persone. Non è mai cambiata.
 
     }
 
     {
         - grimoire_fourthChar has grimFourthCharTwo:
+        {charNameFour} ha raccontato a {player_name} che da giovane la chiamavano Giovane Molotov, e che quando è scappata di casa prima è stata accolta dalla nonna e poi, quando la nonna è morta, da Olivia De Jour, una donna trans che {charNameFour} ha conosciuto mentre lavorava in una conceria. O.U.J. ha introdotto {charNameFour} nella congrega che poi ha portato qui {charNameFour} nel '72. Con {charNameFour} c'erano anche Katia e Wilma e un'altra persona. E quella persona ha promesso loro che le avrebbe portate in un luogo, un luogo dove ci sarebbe stato abbastanza potere per liberarsi dei fascisti. E {charNameFour} è arrabbiata perché quel luogo è <i>questo</i> luogo e questo luogo non è cambiato in cinquant'anni e {charNameFour} non capisce non capisce non capisce non capisce non capisce mai. {charNameFour} fa solo, {charNameFour} non pensa, e {charNameFour} non si chiede perché è tutto rimasto così.
 
     }
 
