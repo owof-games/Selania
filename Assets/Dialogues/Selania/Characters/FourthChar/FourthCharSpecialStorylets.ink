@@ -93,15 +93,14 @@
         {charTag(FourthCharacter, "gossip")}:                                   Si parla tanto di galli nel pollaio, ma anche due gallinelle possono darsela di santa ragione se pensano di essere nel giusto.
         {charTag(FourthCharacter, "neutral")}:                                  Però la cosa della magia che Selanìa ha lanciato per i sigilli: non me la ricordavo così prudente.
         {charTag(FourthCharacter, "gossip")}:                                   Una parte di me, quella maliziosa, si chiede se era prudenza o gelosia per i suoi segreti, sai?
-        {charTag(FourthCharacter, "loving")}:                                   E Y.
-        {charTag(FourthCharacter, "melanchonic")}:                              Ci ho messo così tanto a ricordarmi che la, no, non lo dico più, che avevamo Yuri nel gruppo.
-        {charTag(FourthCharacter, "loving")}:                                   Katia, Olivia, Selanìa, Yuri, io.
+        {charTag(FourthCharacter, "loving")}:                                   E Ylenia.
+        {charTag(FourthCharacter, "loving")}:                                   Katia, Olivia, Selanìa, Ylenia, io.
         {charTag(FourthCharacter, "neutral")}:                                  La Katia è diventata famosa, lo sai?
                                                                                 La RAI le ha fatto anche un documentario.
                                                                                 E va sempre in TV.
                                                                                 Crede di cambiare le cose dall'interno, immagino.
         {charTag(FourthCharacter, "frustrated")}:                               Vigliacca.
-        {charTag(FourthCharacter, "neutral")}:                                  Di Yuri so poco: avevo comprato il suo ultimo romanzo qualche anno fa, ma non sono mai stata una paziente e ci sono cose troppo incasinate.
+        {charTag(FourthCharacter, "neutral")}:                                  Di Ylenia so poco: avevo comprato il suo ultimo romanzo qualche anno fa, ma non sono mai stata una paziente e ci sono cose troppo incasinate.
         {charTag(FourthCharacter, "melanchonic")}:                              E Olivia.
         {charTag(FourthCharacter, "neutral")}:                                  Quando sono andata via di qui per un po' siamo tornate a vivere assieme, ma questo posto ci aveva cambiate troppo.
                                                                                 Però mi mandava lunghe lettere, lunghissime lettere.
@@ -148,7 +147,9 @@
                                                                                 //Sblocco del grimorio
                                                                                         ~ grimoire_isEnabled = true
         {charTag(FourthCharacter, "neutral")}:                                  Ci ho pianto sopra un po', ma non sembra essersi rovinato.
-                                                                                TODO: qualche modifica alla carta?        
+                                                                                TODO: qualche modifica alla carta?
+                                                                                E sono felice che la congrega sia andata avanti, che esista ancora dopo tutti questi decenni.
+        {charTag(FourthCharacter, "loving")}:                                   Forse faranno errori che noi non abbiamo ancora provato.        
 
             -> fourth_char_closing_storylet ->
             -> options_fourth_character   
