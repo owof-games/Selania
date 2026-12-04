@@ -3,8 +3,8 @@
 
 
                                                 W.R. è su di giri, si è già persa due volte. E poi sarei io quello piccolo del gruppo. Beh: quello piccolo continua a pensare che sia un'idea idiota, e che dobbiamo andare a menarli quelli là, non cercare le magie. O.U.J. mi ha detto che se non penso alle cose belle, rimanere qui sarà faticoso. Quindi: pro di questa esperienza.
-                                                1. Sono lontano da mia madre e dalle sue rotture per ogni cosa.
-                                                2. Niente scuola, niente teste di merda come Matteo, niente battute del cazzo.
+                                                1. Niente scuola, niente teste di merda come Matteo, niente battute del cazzo.
+                                                2. Con O.U.J. in giro mi sento al sicuro.
                                                 3. Le ragazze mi vogliono bene, anche se non sono sicuro che mi vogliano tutte qui.
                                                 4. In particolare K.: un ragazzo in una congrega non le va giù.
                                                 5. Però forse qui posso provare che anche io so fare magie. Spero.
