@@ -67,13 +67,14 @@
         {charTag(FourthCharacter, "neutral")}:                          E tu chi sei?
                 -> name_choice.top2 ->
                 -> gender ->
+        {charTag(FourthCharacter, "neutral")}:                          Vedrò di ricordarmelo, ma se ti chiamo "ehi tu", non prenderla sul personale, è che ho una memoria del cavolo.        
         {charTag(FourthCharacter, "frustrated")}:                       URSULA!!!!!
         {charTag(FourthCharacter, "neutral")}:                          Dove si sarà cacciata quella cretina pelosa?
-        {charTag(FourthCharacter, "frustrated")}:                       Se non torno presto alla baita sola la Dea sa che macelli mi ritrovo.
+        {charTag(FourthCharacter, "frustrated")}:                       Se non torno presto alla baita solo la Dea sa che macelli mi ritrovo.
         {charTag(FourthCharacter, "verbose")}:                          Una lascia la Perla da sola a casa per mezz'ora e o brucia qualcosa o ci porta un maschio.
                                                                         Così finisce per litigare con le altre gallinelle.
                                                                         E tocca a me sistemare i casini.
-        {charTag(FourthCharacter, "gossip")}:                           Anche se ultimamente ci porta in casa di quei cessi che non hai idea, {player_name}.
+        {charTag(FourthCharacter, "gossip")}:                           Anche se ultimamente ci porta in casa di quei cessi che non hai idea.
                                                                         Il Pino manco i denti c'aveva tra un po'.
         {charTag(FourthCharacter, "neutral")}:                          E ho capito che quella vuole sposarsi prima di schiattare, ma un po' di amor proprio, no?
         {charTag(FourthCharacter, "gossip")}:                           Però il Pino non ci vede una ceppa, e almeno non vede quant'è brutta la Perla.
@@ -88,20 +89,46 @@
                                                                         D'altronde ogni famiglia ha il suo scemo, no?
         {charTag(FourthCharacter, "frustrated")}:                       O sei anche tu unə di quelli lì che glielo leccherebbe subito a Musk?
 
-            + \ {charTag(PG, "neutral")}:                               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+            + \ {charTag(PG, "neutral")}:                               Ma in quante siete alla baita?
                     -> glyph_choice_manager(false, airC)->
+                        {charTag(FourthCharacter, "neutral")}:          Ora in sei, ma dipende molto da quante gallinelle ci mandan su dall'associazione.
+                                                                        Ma queste sono giovani, non hanno tutta 'sta voglia di restare sui monti con due vecchie trans per più di qualche settimana.
+                        {charTag(FourthCharacter, "gossip")}:           Manco io ci vorrei stare con me.
+                        {charTag(FourthCharacter, "neutral")}:          Giusto una, la Giusy, si ostina a tornare.
+                                                                        E a spiegare alla Perla come truccarsi decentemente.
+                        {charTag(FourthCharacter, "loving")}:           Ma una vecchia cagna non può imparare nuovi trucchi, no?
 
-            + \ {charTag(PG, "neutral")}:                               Cosa ti renderà più stabile? Da quali fondamenta parti?
+            + \ {charTag(PG, "neutral")}:                               Leccarglielo no, ma ha indubbiamente un buon fiuto per gli investimenti.
                     -> glyph_choice_manager(false, earthC)->
+                {charTag(FourthCharacter, "frustrated")}:               Nonna stai calma, stai calma.
+                                                                        Calma sto cazzo.
+                                                                        TODO: aggiungere cose
+
     
-            + \ {charTag(PG, "neutral")}:                               Cosa vuoi? Come puoi cambiare questa situazione?
+            + \ {charTag(PG, "neutral")}:                               Una sola parola: Eat The Rich!
                     -> glyph_choice_manager(false, fireC)->
+                        {charTag(FourthCharacter, "neutral")}:          Sono tre parole.
+                        {charTag(FourthCharacter, "frustrated")}:       E non digerisco più manco le uova, figurarsi i ricchi.
+                        {charTag(FourthCharacter, "loving")}:           Ma apprezzo lo spirito.
+                        {charTag(FourthCharacter, "neutral")}:          Anche se sono più all'antica.
+                        {charTag(FourthCharacter, "loving")}:           Da ghigliottina.
                     
-            + \ {charTag(PG, "neutral")}:                               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+            + \ {charTag(PG, "neutral")}:                               La Perla è la tua migliore amica?
                     -> glyph_choice_manager(false, waterC)->
+                        {charTag(FourthCharacter, "gossip")}:           La Perla è la mia sciagura!
+                        {charTag(FourthCharacter, "neutral")}:          Ci siamo conosciute che batteva ancora, e invece di attaccarmi le piattole mi ha tirato dei pipponi per ore sui tipi con cui usciva.
+                                                                        E dopo vent'anni non è cambiato nulla.
+                        {charTag(FourthCharacter, "frustrated")}:       Se una nasce oca rimane oca.
+                        {charTag(FourthCharacter, "loving")}:           Ma le voglio bene.
+                        {charTag(FourthCharacter, "gossip")}:           Solo, non dirglielo o si fa tutta smielosa.
                     
-            + \ {charTag(PG, "neutral")}:                               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+            + \ {charTag(PG, "neutral")}:                               Sospetto che questo posto saprebbe difendersi da Massimiliano.
                     -> glyph_choice_manager(false, aetherC)->
+                        {charTag(FourthCharacter, "frustrated")}:       Come?
+                                                                        Con gli scoiattoli che gli lanciano le ghiande?
+                                                                        Gli alberi che gli fanno lo sgambetto?
+                        {charTag(FourthCharacter, "neutral")}:          O dio, quello è così fisso sul suo computer che effettivamente potrebbe cascare e sbattare la testa anche stando fermo.
+                                                                        Magari si ripiglia.
             -
         {charTag(FourthCharacter, "verbose")}:                          Ai miei tempi...
         {charTag(FourthCharacter, "frustrated")}:                       Merda, sono diventata una di <i>quelle</i> vecchie.
