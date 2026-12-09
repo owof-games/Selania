@@ -161,9 +161,9 @@
         {charTag(FourthCharacter, "gossip")}:                           E io che pensavo che non mi stupivo più di niente.
         {charTag(FourthCharacter, "verbose")}:                          Vieni qui {player_name}, e fai raccontare a questa vecchiaccia una storiella.
         {charTag(FourthCharacter, "neutral")}:                          Una volta non mi chiamavano {charNameFour}, ma Giovane Molotov.
-                                                                        Perché sono sempre stata una che si accende subito, ma non sono sempre stata una vecchia.
-        {charTag(FourthCharacter, "gossip")}:                           E all'epoca ero ancora convinta di essere un ragazzo.
-        {charTag(FourthCharacter, "neutral")}:                          Ho sempre avuto il pallino per alcune cose: menare i fasci, fumarmi i miei due pacchetti al giorno, e la magia.
+                                                                        Perché sono sempre stata una che si accende subito, ma non sono sempre stata una vecchiaccia come ora.
+        {charTag(FourthCharacter, "gossip")}:                           E all'epoca andavo ancora in giro come un ragazzo.
+        {charTag(FourthCharacter, "neutral")}:                          Tre cose non sono mai cambiate però: menare i fasci, fumarmi i miei due pacchetti al giorno, e la passione per la magia.
                                                                         E così sono finita a sedici anni in una congrega di streghe.
         {charTag(FourthCharacter, "frustrated")}:                       Posso assicurarti {player_name} che in poche erano contente di avere un ragazzo tra loro.
         {charTag(FourthCharacter, "neutral")}:                          Ma la Olivia.
@@ -177,22 +177,50 @@
                                                                         Un posto dove c'è tutto il potere che ci serve per sbarazzarci dei fasci.
         {charTag(FourthCharacter, "verbose")}:                          E tu che hai quindici anni e già le balle piene delle squadrette amiche di Confindustria, cosa fai tu davanti a una proposta del genere?
         
-            + \ {charTag(PG, "neutral")}:                               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+            + \ {charTag(PG, "neutral")}:                               Studio tutto quello che trovo sul tema.
                     -> glyph_choice_manager(false, airC)->
+                    {charTag(FourthCharacter, "verbose")}:              Avresti fatto felice <i>quella là</i>.
+                    {charTag(FourthCharacter, "neutral")}:              A lei piaceva studiare qualsiasi cosa.
+                                                                        Piante, sassi, temi natale, onde del mare, i peli del culo del Che.
+                    {charTag(FourthCharacter, "frustrated")}:           Studiava anche le persone.
 
-            + \ {charTag(PG, "neutral")}:                               Cosa ti renderà più stabile? Da quali fondamenta parti?
+            + \ {charTag(PG, "neutral")}:                               Mi prendo del tempo per non fare una scelta di pancia.
                     -> glyph_choice_manager(false, earthC)->
+                    {charTag(FourthCharacter, "verbose")}:              A quindici anni?
+                    {charTag(FourthCharacter, "gossip")}:               A quell'età io avevo solo voglia di far casino e scoprire il sesso.
+                    {charTag(FourthCharacter, "neutral")}:              Ero <i>soltanto</i> pancia.
+                                                                        Forse sei più responsabile di me.          
                     
-            + \ {charTag(PG, "neutral")}:                               Cosa vuoi? Come puoi cambiare questa situazione?
+            + \ {charTag(PG, "neutral")}:                               Preparo subito lo zaino per partire.
                     -> glyph_choice_manager(false, fireC)->
+                    {charTag(FourthCharacter, "neutral")}:              ESATTO.
+                                                                        Tra l'altro iniziava tutto a starmi troppo stretto.
+                                                                        E avevo voglia di qualcosa di nuovo.
+                                                                        Probabilmente avrei detto di "sì" anche se mi avessero proposto di vestirmi da vecchina e portare mele avvelenate a quelli di Avanguardia Nazionale o di Ordine Nuovo.
 
-            + \ {charTag(PG, "neutral")}:                               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+            + \ {charTag(PG, "neutral")}:                               Mi affido all'opinione di Olivia.
                     -> glyph_choice_manager(false, waterC)->
+                    {charTag(FourthCharacter, "verbose")}:              Olivia all'epoca voleva solo andarsene dalla città.
+                    {charTag(FourthCharacter, "melanchonic")}:          Ma non lo sapeva nemmeno lei, mi sa.
+                                                                        Era stanca di lottare per ogni cosa.
+                    {charTag(FourthCharacter, "neutral")}:              Forse voleva solo una bella casetta, un marito o delle amiche a cui cucinare.
+                                                                        Leggersi i suoi Liala.
+                                                                        Fare qualche piccolo incantesimo per le vicine, robe per i dolori o contro i mariti violenti.
+                                                                        Quando le è stata fatta la proposta di andarcene per un po' dalla città, ha detto subito di <i>sì</i> senza nemmeno pensarci.
 
-            + \ {charTag(PG, "neutral")}:                               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+            + \ {charTag(PG, "neutral")}:                               Mi chiedo quale sarà il prezzo di quel potere.
                 -> glyph_choice_manager(false, aetherC)->
-            - 
-        {charTag(FourthCharacter, "melanchonic")}:                      Detto tra noi non ero così convinto di andare a caccia di Narnia.
+                    {charTag(FourthCharacter, "melanchonic")}:          Ecco, questa sarebbe stata una buona domanda.
+                    {charTag(FourthCharacter, "neutral")}:              Domanda che a lungo non si è fatta il quindicenne, ma a onor del vero manco le più vecchie del gruppo.
+                    {charTag(FourthCharacter, "verbose")}:              Ma sai una cosa?
+                                                                        A volte è bene non farsi troppe domande.
+                                                                        O non si combina più nulla.
+
+            -
+        {charTag(FourthCharacter, "neutral")}:                          Devi capire comunque che non ne potevamo più.
+                                                                        Soprattutto noi giovanissimi avevamo visto la possibilità di un futuro diverso con le lotte del decennio precedente, e già stavano cercando di portarci via tutto.
+        {charTag(FourthCharacter, "frustrated")}:                       E non potevamo permetterlo.
+        {charTag(FourthCharacter, "melanchonic")}:                      Ma detto tra noi non ero così convinto di andare a caccia di Narnia.
         {charTag(FourthCharacter, "frustrated")}:                       Soprattutto guidate da <i>quella là</i>.
         {charTag(FourthCharacter, "neutral")}:                          No, qui sto dicendo una minchiata: all'epoca avevo una cotta enorme per <i>quella là</i>.
         {charTag(FourthCharacter, "frustrated")}:                       Che è la cosa che m'ha cacciato più nei casini, maledetto sia il cazzo.
