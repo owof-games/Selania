@@ -88,19 +88,19 @@
         {charTag(FourthCharacter, "verbose")}:                                  Come la parte sulle piante che hai sul grimorio: l'ha scritta lei, sai?
                                                                                 Ma la Katia non ha mai capito che riuscire a far funzionare una cosa non significa averla capita.
                                                                                 E le piante di questo posto a me sono sempre sembrate più testone di Ursula.
-        {charTag(FourthCharacter, "gossip")}:                                   Dovresti chiederglielo alla Katia se la becchi quante volte siamo state male in quei due anni per colpa dei suoi "giuro che è buono"!
+        {charTag(FourthCharacter, "gossip")}:                                   Dovresti chiederglielo alla Katia, se la becchi, quante volte siamo state male in quei due anni per colpa dei suoi "giuro che è buono"!
+                                                                                Diglielo proprio così: "Quante volte le tue amiche son state male perché tu hai giurato che era buono quello che gli avevi preparato?".
         {charTag(FourthCharacter, "melanchonic")}:                              Forse doveva essere meno severa con Selanìa, perché alla fine tutte e due ragionavano allo stesso modo: loro avevano ragione, noi altre eravamo delle cretine.
         {charTag(FourthCharacter, "gossip")}:                                   Si parla tanto di galli nel pollaio, ma anche due gallinelle possono darsela di santa ragione se pensano di essere nel giusto.
         {charTag(FourthCharacter, "neutral")}:                                  Però la cosa della magia che Selanìa ha lanciato per i sigilli: non me la ricordavo così prudente.
         {charTag(FourthCharacter, "gossip")}:                                   Una parte di me, quella maliziosa, si chiede se era prudenza o gelosia per i suoi segreti, sai?
-        {charTag(FourthCharacter, "loving")}:                                   E Ylenia.
-        {charTag(FourthCharacter, "loving")}:                                   Katia, Olivia, Selanìa, Ylenia, io.
         {charTag(FourthCharacter, "neutral")}:                                  La Katia è diventata famosa, lo sai?
                                                                                 La RAI le ha fatto anche un documentario.
                                                                                 E va sempre in TV.
                                                                                 Crede di cambiare le cose dall'interno, immagino.
         {charTag(FourthCharacter, "frustrated")}:                               Vigliacca.
-        {charTag(FourthCharacter, "neutral")}:                                  Di Ylenia so poco: avevo comprato il suo ultimo romanzo qualche anno fa, ma non sono mai stata una paziente e ci sono cose troppo incasinate.
+        {charTag(FourthCharacter, "neutral")}:                                  Di Ylenia invece so poco: avevo comprato il suo ultimo romanzo qualche anno fa, ma non sono mai stata una paziente e ci sono cose troppo incasinate.
+                                                                                Però mi ricordo il giorno in cui si è riletta e ha cambiato nome: galleggiava nell'aria da quanto era felice.
         {charTag(FourthCharacter, "melanchonic")}:                              E Olivia.
         {charTag(FourthCharacter, "neutral")}:                                  Quando sono andata via di qui per un po' siamo tornate a vivere assieme, ma questo posto ci aveva cambiate troppo.
                                                                                 Però mi mandava lunghe lettere, lunghissime lettere.
@@ -108,7 +108,7 @@
                                                                                 Anche i diari: li trovavi ovunque.
         {charTag(FourthCharacter, "neutral")}:                                  E io non rispondevo spesso, alle lettere.
         {charTag(FourthCharacter, "melanchonic")}:                              Alla fine non rispondevo mai.
-        {charTag(FourthCharacter, "neutral")}:                                  Mi sono detta spesso che dopo che è nato Fabio e Gloria se ne è andata non avevo tempo per nulla.
+        {charTag(FourthCharacter, "neutral")}:                                  Mi sono detta per anni che dopo che è nato Fabio e Gloria se ne è andata non avevo tempo per nulla.
                                                                                 O forse non volevo sapere nulla di lei, perché non volevo sapere nulla di me.
                                                                                 Poi c'è stata la bomba, quella del due agosto.
                                                                                 Ci ho messo un po' a capire che c'era anche lei lì, tra i morti.
@@ -123,20 +123,44 @@
         {charTag(FourthCharacter, "frustrated")}:                               Cosa diavolo ce ne facciamo?
 
 
-            + \ {charTag(PG, "neutral")}:                                       Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+            + \ {charTag(PG, "neutral")}:                                       Lo scriviamo e studiamo così da imparare.
                     -> glyph_choice_manager(false, airC)->
+                        {charTag(FourthCharacter, "frustrated")}:               Imparare cosa, {player_name}?
+                                                                                Questo mondo sta andando verso il suicidio col sorriso spalmato in faccia.
+                        {charTag(FourthCharacter, "melanchonic")}:              Mentre noi ci sentiamo solo che più vecchie, inutili.
+                        {charTag(FourthCharacter, "neutral")}:                  Ma boh.
+                                                                                Magari qualcuno di più sveglio può impararsi qualcosa dalla mia storia?
                     
-            + \ {charTag(PG, "neutral")}:                                       Cosa ti renderà più stabile? Da quali fondamenta parti?
+            + \ {charTag(PG, "neutral")}:                                       Ce lo godiamo, e lasciamo che siano lə più giovani a lottare, senza restare d'intralcio.
                     -> glyph_choice_manager(false, earthC)->
+                        {charTag(FourthCharacter, "neutral")}:                  La stessa roba che mi dice la Perla.
+                        {charTag(FourthCharacter, "gossip")}:                   E non è un complimento.
+                        {charTag(FourthCharacter, "neutral")}:                  Forse ha senso: probabilemnte è da un po' che ho smesso di capire il mondo.
+                                                                                Dovrei lasciare andare tutto, far sì che ci pensino le ragazzine di oggi a continuare il nostro lavoro.
+                        {charTag(FourthCharacter, "loving")}:                   E prendermi qualche gatto.
 
-            + \ {charTag(PG, "neutral")}:                                       Cosa vuoi? Come puoi cambiare questa situazione?
+            + \ {charTag(PG, "neutral")}:                                       Lo usiamo come un coltello per capire quali sono le cose importanti, e quali no.
                     -> glyph_choice_manager(false, fireC)->
+                        {charTag(FourthCharacter, "frustrated")}:               <i>Importanti</i> per chi?
+                        {charTag(FourthCharacter, "neutral")}:                  Perché un po' anche quello è il punto.
+                                                                                Ma soprattutto: ho quasi settant'anni, non dovrei averlo imparato, un po', cos'è importante e cosa no?
+                        {charTag(FourthCharacter, "frustrated")}:               Sennò cosa minchia ho vissuto a fare tutto 'sto bordello?
 
-            + \ {charTag(PG, "neutral")}:                                       Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+            + \ {charTag(PG, "neutral")}:                                       Ne condividiamo il peso con chi ci è vicino, così da poter andare avanti.
                     -> glyph_choice_manager(false, waterC)->
+                        {charTag(FourthCharacter, "frustrated")}:               Ma le persone che ho vicino hanno altri pensieri e problemi, {player_name}.
+                        {charTag(FourthCharacter, "melanchonic")}:              Se sono ancora vive.
+                        {charTag(FourthCharacter, "gossip")}:                   O se non sono rincretinite dal cazzo, come La Perla.
+                        {charTag(FourthCharacter, "frustrated")}:               O forse sono solo un'orgogliosa di merda, e non voglio chiedere aiuto.
                 
-            + \ {charTag(PG, "neutral")}:                                       Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+            + \ {charTag(PG, "neutral")}:                                       Lo lasciamo dov'è, e continuiamo a chiedere di più anche per chi un passato ancora non ce l'ha.
                     -> glyph_choice_manager(false, aetherC)->
+                        {charTag(FourthCharacter, "neutral")}:                  Bella e nobile come cosa.
+                        {charTag(FourthCharacter, "frustrated")}:               Ma il passato è un peso per me, {player_name}.
+                        {charTag(FourthCharacter, "melanchonic")}:              Un peso quando penso alle cose che non ho ottenuto.
+                                                                                Un peso quando penso alle bellezze che ho perso.
+                                                                                Un peso quando penso al tempo che non ho vissuto come me stessa.
+                                                                                Come me lo lascio andare via 'sto peso?
         - 
         {charTag(FourthCharacter, "neutral")}:                                  Notavo che tutti i riti che Selanìa ha creato sono in qualche modo legati a noi, alle cose che abbiamo imparato in quei due anni.
         {charTag(FourthCharacter, "frustrated")}:                               All'epoca Selanìa era convinta di essere l'unica ad averci capito qualcosa, qualcosa di importante.
