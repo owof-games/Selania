@@ -17,22 +17,46 @@
         {charTag(FourthCharacter, "frustrated")}:                       Ma vedi tu se per quella scema di una cagna mi tocca farmi i chilometri a piedi, con le gambe che mi ritrovo.
         {charTag(FourthCharacter, "neutral")}:                          Non è che l'hai vista tu?
                                                                         Una bestiaccia alta uno sputo che si crede un alano, una smorfiosetta disobbidiente.
-        {charTag(FourthCharacter, "melanchonic")}:                      Come diavolo l'ha tirata su il Fabio, quella lì.
+        {charTag(FourthCharacter, "melanchonic")}:                      Ma come diavolo l'ha tirata su il Fabio quella lì, pace all'anima sua.
             
-            + \ {charTag(PG, "neutral")}:                               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+            + \ {charTag(PG, "neutral")}:                               Quindi abita qui vicino?
                     -> glyph_choice_manager(false, airC)->
+                        {charTag(FourthCharacter, "frustrated")}:       <i>Vicino</i> per modo di dire.
+                        {charTag(FourthCharacter, "neutral")}:          Sto in una cascina su una delle colline che circondano questo buco.
+                                                                        Vediamo la stazione da lì.
+                        {charTag(FourthCharacter, "gossip")}:           Mi ha sorpresa rivederla operativa dopo tutti questi anni.
+                        {charTag(FourthCharacter, "frustrated")}:       Se passava dalla cascina mi sarei evitata la faticaccia.                                                
                 
-            + \ {charTag(PG, "neutral")}:                               Cosa ti renderà più stabile? Da quali fondamenta parti?
+            + (posta) \ {charTag(PG, "neutral")}:                       Abbiamo una cagnolina che porta la posta da queste parti, forse è lei?
                     -> glyph_choice_manager(false, earthC)->
+                        {charTag(FourthCharacter, "frustrated")}:       Potevi dirmelo subito, no?
+                        {charTag(FourthCharacter, "neutral")}:          No, scusa, tu non c'entri nulla.
+                                                                        Ma detto tra me e te, io non la volevo prendere.
+                        {charTag(FourthCharacter, "frustrated")}:       Ma che facevo, la lasciavo al canile, quella zuccona?
+
                     
-            + \ {charTag(PG, "neutral")}:                               Cosa vuoi? Come puoi cambiare questa situazione?
+            + \ {charTag(PG, "neutral")}:                               Mi piace chi disobbidisce.
                     -> glyph_choice_manager(false, fireC)->
+                        {charTag(FourthCharacter, "frustrated")}:       Anche a me, se fatto col cervello.
+                                                                        Il problema è che questa un cervello non ce l'ha.
+                        {charTag(FourthCharacter, "neutral")}:          Mese scorso è sparita nel bosco per mezza giornata, e quando è tornata la stava inseguendo un cinghiale.
+                                                                        Abbiamo fatto appena in tempo a chiuderci in casa, con la Perla che urlava come se l'avessero sgozzata.
+                        {charTag(FourthCharacter, "gossip")}:           Sono rimasti si segni delle zanne nella porta.                                              
+
                 
-            + \ {charTag(PG, "neutral")}:                               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+            + \ {charTag(PG, "neutral")}:                               Vista la grande camminata, vuole riposarsi?
                     -> glyph_choice_manager(false, waterC)->
+                        {charTag(FourthCharacter, "gossip")}:           La Perla dice sempre che il giorno in cui mi fermo, muoio.
+                                                                        Come gli squali.
+                        {charTag(FourthCharacter, "loving")}:           Ma sei molto gentile.                                                                             
+
                     
-            + \ {charTag(PG, "neutral")}:                               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+            + \ {charTag(PG, "neutral")}:                               Forse la cagnolina sente la mancanza di questo Fabio?
                     -> glyph_choice_manager(false, aetherC)->
+                        {charTag(FourthCharacter, "frustrated")}:       Se non la trovo presto la aiuto a raggiungerlo, maledetta.
+                        {charTag(FourthCharacter, "neutral")}:          Però sì, sente la sua mancanza, e molto.
+                                                                        Dorme solo se ha la sua maglietta vicino.
+                        {charTag(FourthCharacter, "loving")}:           A quanto pare non ama solo la pizza la bestiaccia.                                               
                 
         -
         {charTag(FourthCharacter, "frustrated")}:                       Vabbè, prima o poi tornerà quella cagnaccia.
