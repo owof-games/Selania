@@ -829,10 +829,37 @@
     ~ temp charNameFour = translator(fourthChar_ActualName)
     ~ temp charNameFive = translator(fifthChar_ActualName)
 
-    // La prima cena con Massimiliano dopo la morte di Fabio è stata difficile, perché non sapevano di cosa parlare, e Nonna faceva domande a cui lui rispondeva a monosillabi, senza chiederle nulla in cambio. Poi lei ha detto “ti riaccompagno a casa in moto”, e lui si è illuminato, ed hanno scoperto di avere una passione immensa per le moto in comune, e a una certa si è fatta così tardi che Massimiliano è rimasto a dormire da lei. Il giorno dopo se ne è andato all’Uni in fretta e furia, ma il fine settimana le ha portato un nuovo kit di bussole per la sua moto “perché non riusciva a vedere il casino e lo sporco in cui stavano le sue” e un paio di panini, e si sono messi a sistemare una vecchia moto che Nonna aveva recuperato per Perla, ma che lei non ha mai usato
 
+    {charTag(FourthCharacter, "gossip")}:                           Sono sempre stata una ciofeca in cucina.
+                                                                    Campo a pasta e minestrone d'inverno, riso freddo e caprese il resto dell'anno.
+    {charTag(FourthCharacter, "loving")}:                           Feta, melone e menta se ho ospiti e voglio fare l'esotica.
+    {charTag(FourthCharacter, "neutral")}:                          Prima era Gloria a fare miracoli in casa.
+                                                                    Mentre Liveta era più da panini e buste di patatine.
+    {charTag(FourthCharacter, "gossip")}:                           Il povero Fabio da piccolo aveva imparato per lo meno a farsi delle uova o delle cotalette, giusto per avere un po' di varietà.
+    {charTag(FourthCharacter, "neutral")}:                          Però la prima sera che è venuto a trovarci Massimiliano volevo cucinare qualcosa di dignitoso.
+                                                                    Avrò chiesto consigli a tutte le gallinelle della baita, che mi guardavano come se fossi stata posseduta.
+    {charTag(FourthCharacter, "gossip")}:                           La Perla voleva avvisare i pompieri.
+    {charTag(FourthCharacter, "frustrated")}:                       Stronza.
+    {charTag(FourthCharacter, "neutral")}:                          Alla fine gli ho preparato una torta salata con le cose dell'orto della Perla.
+    {charTag(FourthCharacter, "loving")}:                           E sono riuscita nel miracoloso intento di bruciare le verdure e lasciare cruda la sfoglia.
+    {charTag(FourthCharacter, "melanchonic")}:                      Non la cosa peggiore della serata.
+    {charTag(FourthCharacter, "neutral")}:                          La cosa peggiore è stata la conversazione a monosillabi.
+                                                                    Gli ho chiesto di tutto, e lui per due ore ha risposto solo "Sì", "No", "Mmm", senza mai chiedermi nulla.
+    {charTag(FourthCharacter, "frustrated")}:                       A un certo punto odiavo quel "Mmm" volevo strozzarglielo in gola, mi sembrava che mi prendesse per il culo.
+    {charTag(FourthCharacter, "neutral")}:                          Dopo il grappino digestivo c'era così tanto silenzio che gli ho detto: "Ti riaccompagno a casa in moto".
+                                                                    E lì mi si è acceso davanti un altro nipote.
+    {charTag(FourthCharacter, "loving")}:                           La grappa è corsa per tutta la sera mentre parlavamo di trazione e ABS e del piacere di guidare per ore senza una meta.
+    {charTag(FourthCharacter, "neutral")}:                          Mi ha raccontato nel dettaglio di come era felice quando si è fatto tutto il Sellaronda con Fabio, e io ho rilanciato con la mia doppia esperienza col Gavia e del freddo che ho mangiato quando mi si è forata la gomma ed ero nel mezzo del nulla.
+                                                                    Quando gli ho fatto vedere la mia Monster, la mitica 600, gli sono venuti gli occhi lucidi.
+                                                                    Tra una chiacchiera e l'altra ci siamo addormetati sul divano del garage, e quando mi sono alzata per pisciare e andare a letto non si è accorto di niente.
+                                                                    Al mattino la terribile torta salata era finita e sul tavolo c'era un bigliettino: "Ehi Nonna, sono sceso per una lezione online che qui non prende. Grazie per ieri sera!"
+                                                                    Eh.
+    {charTag(FourthCharacter, "loving")}:                           <i>Nonna</i>.
+    {charTag(FourthCharacter, "neutral")}:                          Saranno dieci anni ormai che mi chiamano {charNameFour}, ma lo fanno per rispetto, spero, per riconoscere l'esperienza.
+    {charTag(FourthCharacter, "loving")}:                           Non quel <i>Nonna</i> che indica un legame.
+    {charTag(FourthCharacter, "neutral")}:                          Quando la Perla mi ha vista in lacrime al tavolo si è messa a piangere disperata, convinta che fosse morto di nuovo qualcuno.
+    {charTag(FourthCharacter, "frustrated")}:                       Ci avrò messso mezz'ora prima di calmarla, l'oca.
 
-    {charTag(FourthCharacter, "neutral")}:       Frase
    
             + \ {charTag(PG, "neutral")}:         Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
                     -> glyph_choice_manager(false, airC)->
@@ -849,6 +876,12 @@
             + \ {charTag(PG, "neutral")}:         Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
                     -> glyph_choice_manager(false, aetherC)->
             -
+    {charTag(FourthCharacter, "loving")}:                           Il primo fine settimana dopo quella cena Massimiliano si è presentato a casa con due panini e un nuovo kit di bussole perché "Mi parte l'OCD a vedere tutto lo sporco e il casino in cui stanno le tue".
+    {charTag(FourthCharacter, "neutral")}:                          Ho deciso che dovevo testarle e abbiamo messo mano alla malandata Valico di quella cretina della Perla, che l'ha comprata giusto per avere una scusa per parlare col contadino che si è stabilito giù a valle da un paio d'anni.
+    {charTag(FourthCharacter, "frustrated")}:                       Quella c'ha la segatura tra le orecchie.
+    {charTag(FourthCharacter, "neutral")}:                          Ma stiamo facendo miracoli con quelle bussole. 
+    {charTag(FourthCharacter, "loving")}:                           E ho deciso che se riusciamo a sistemarla per bene gliela regalo, così possiamo andare a farci qualche girata assieme.
+    {charTag(FourthCharacter, "neutral")}:                          Tanto la Perla farà le sue scenate e poi si dimenticherà di nuovo di averla comprata.
     
     -> fourth_char_closing_storylet ->
     ->->

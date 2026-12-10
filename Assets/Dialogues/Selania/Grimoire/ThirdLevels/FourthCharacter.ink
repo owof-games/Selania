@@ -65,6 +65,8 @@
     {
         - grimoire_fourthChar has grimFourthCharKitchenAlone:
 
+            La prima cena tra {charNameFour} e il nipote Massimiliano è stata difficile, perché {charNameFour} faceva domande a cui Massimiliano rispondeva a monosillabi, senza chiederle nulla in cambio. Poi {charNameFour} ha accennato alla sua moto e Massimiliano si è illuminato.  Hanno scoperto una passione condivisa le moto, che ha impegnato Massimiliano e {charNameFour} in una conversazione durata fino a quando non è arrivato il sonno. Il fine settimana successivo Massimiliano ha regalato a {charNameFour} un nuovo kit di bussole per la sua moto, e ora {charNameFour} e Massimiliano stanno sistemando una vecchia moto di Perla. {charNameFour} vorrebbe regalarla a Massimiliano, con l'idea di farsi dei viaggi assieme.
+
     }
 
     {
