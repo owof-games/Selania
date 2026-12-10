@@ -190,7 +190,8 @@
 
         //Check per bloccare il sigillo Altare
         ~ fourthChar_blocking_Altar_sigil()    
-    
+        
+        //Qualcosa di breve e buffo che parte da “ma tu non eri quella che mangiava tutti i libri di Y.?”, e Carla che risponde che così ha imparato tantissime cose, ed è così che è diventata funzionaria del ministero “e non ho ancora capito se sia una buona cosa. Avevo così tante cose nella testa che vengono da quei libri, dubbi e domande, ma questo lavoro le ha spente tutte” (quindi un poco di malinconia).
 
     {charTag(FourthCharacter, "neutral")}:              Quindi alla fine non hai mangiato tutti i libri.
     - 

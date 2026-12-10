@@ -109,6 +109,14 @@
         //Chiacchiera tra Boccale e Franco
         - are_two_entities_together(ThirdCharacter, PG) && are_two_entities_together(Franco, PG) && grimoire_thirdChar hasnt grimThirdCharFranco && frog_commonStoryletsPause == 0:
             -> frog_and_third_char_chit_chat
+
+        //Chiacchiera tra Nonna e Franco
+        - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(Franco, PG) && grimoire_fourthChar hasnt grimThirdCharFranco && grimoire_fourthChar has grimFourthCharTwo && frog_commonStoryletsPause == 0:
+            -> frog_and_fourth_char_chit_chat
+
+        //Chiacchiera tra Mostro e Franco
+        - are_two_entities_together(FifthCharacter, PG) && are_two_entities_together(Franco, PG) && grimoire_fifthChar hasnt grimFifthCharFranco && frog_commonStoryletsPause == 0:
+            -> frog_and_fifth_char_chit_chat
     
     //Altre
         //Scambio tra Riccio e Carla
@@ -124,7 +132,7 @@
             -> special_mission_one_closed
 
         //Scambio tra Nonna e Carla
-        - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(Carla, PG) && grimoire_fourthChar hasnt grimFourthCharCarla && grimoire_fourthChar has grimFourthCharOne:
+        - are_two_entities_together(FourthCharacter, PG) && are_two_entities_together(Carla, PG) && grimoire_fourthChar hasnt grimFourthCharCarla && grimoire_fourthChar has grimFourthCharTwo:
             -> fourth_Carla  
 
         //Fine demo
@@ -216,6 +224,10 @@
             - are_two_entities_together(FourthCharacter, PG) && library_readStories has CeciliaFormicola && grimoire_fourthChar hasnt grimFourthCharNovel:
                 -> fourth_read_story_library
 
+        //Nonna ha cucinato, e vediamo la scena del dono
+            - are_two_entities_together(FourthCharacter, PG)  && kitchen_fourthCharHasCooked == true && kitchen_fourthCharIsCooking == false && grimoire_fourthChar hasnt grimFourthCharKitchenAlone:
+                -> food_gift_fourth_char           
+
         //(Primo?) sul cane    
             - are_two_entities_together(FourthCharacter, PG) && grimoire_thirdChar has grimThirdCharLetterOne && grimoire_fourthChar hasnt grimFourthCharDog:
                 -> dog_fourth_char
@@ -250,6 +262,12 @@
     //Mostro è in recovery ed entriamo in serra
     {    - are_two_entities_together(FifthCharacter, PG) && entity_location(PG) == Greenhouse && fifthChar_recovery > 0:
             -> fifth_char_first_steps
+    }
+
+    {
+        //Mostro ha cucinato, e vediamo la scena del dono
+            - are_two_entities_together(FifthCharacter, PG) && kitchen_fifthCharHasCooked == true  && kitchen_fifthCharIsCooking == false && grimoire_fifthChar hasnt grimFifthCharKitchenAlone:
+                -> food_gift_fifth_char   
     }
 
 

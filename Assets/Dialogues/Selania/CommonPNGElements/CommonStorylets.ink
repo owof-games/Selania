@@ -1042,6 +1042,92 @@
 
 
 
+=== frog_and_fourth_char_chit_chat
+// - Qui li vedo bene a parlare o di OUJ, o di K., e forse Nonna scopre cose nuove su K.. Inoltre può essere una buona occasione per parlare del tempo bloccato, di come se la vive Franco, di mortalità, immortalità ed eredità.
+//     - Recuperare anche quel pezzo di Joanna Russ sulla legacy. → non riesco a trovarla da nessuna parte: me la sono sognata? XD
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+        //Aggiungiamo a lista list_currentActors
+        ~ list_currentActors += ThirdCharacter
+
+             //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()    
+    
+
+        {charTag(FourthCharacter, "neutral")}:       Frase
+        - 
+                + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                        -> glyph_choice_manager(false, waterC)->
+                        
+                        
+                + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                        -> glyph_choice_manager(false, aetherC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? da quali fondamenta parti?
+                        -> glyph_choice_manager(false, earthC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                        -> glyph_choice_manager(false, airC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                        -> glyph_choice_manager(false, fireC)-> 
+                        
+        -
+
+
+        -> fourth_char_closing_storylet ->
+        ->->
+
+=== frog_and_fifth_char_chit_chat
+// - Qui li vedo bene a parlare o di OUJ, o di K., e forse Nonna scopre cose nuove su K.. Inoltre può essere una buona occasione per parlare del tempo bloccato, di come se la vive Franco, di mortalità, immortalità ed eredità.
+//     - Recuperare anche quel pezzo di Joanna Russ sulla legacy. → non riesco a trovarla da nessuna parte: me la sono sognata? XD
+        ~ temp charNameOne = translator(firstChar_ActualName)
+        ~ temp charNameTwo = translator(secondChar_ActualName)
+        ~ temp charNameThree = translator(thirdChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
+
+        //Aggiungiamo a lista list_currentActors
+        ~ list_currentActors += ThirdCharacter
+
+             //Check per bloccare il sigillo Altare
+        ~ fourthChar_blocking_Altar_sigil()    
+    
+
+        {charTag(FourthCharacter, "neutral")}:       Frase
+        - 
+                + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
+                        -> glyph_choice_manager(false, waterC)->
+                        
+                        
+                + \ {charTag(PG, "neutral")}:               Qual è la verità? Come sta/starà la comunità per via di questo evento/scelta?
+                        -> glyph_choice_manager(false, aetherC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa ti renderà più stabile? da quali fondamenta parti?
+                        -> glyph_choice_manager(false, earthC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
+                        -> glyph_choice_manager(false, airC)->
+                        
+                
+                + \ {charTag(PG, "neutral")}:               Cosa vuoi? Come puoi cambiare questa situazione?
+                        -> glyph_choice_manager(false, fireC)-> 
+                        
+        -
+
+
+        -> fifth_char_closing_storylet ->
+        ->->
+
 === third_mentor_chit_chat ===
     ~ temp charNameOne = translator(firstChar_ActualName)
     ~ temp charNameTwo = translator(secondChar_ActualName)

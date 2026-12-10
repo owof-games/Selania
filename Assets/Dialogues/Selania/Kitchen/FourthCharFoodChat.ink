@@ -8,6 +8,7 @@
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
     
 {charTag(FourthCharacter, "neutral")}:       Cuciniamo?
@@ -23,7 +24,8 @@
     ~ temp charNameOne = translator(firstChar_ActualName)
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
-    ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFour = translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
     
     
@@ -228,7 +230,8 @@
         ~ temp charNameOne = translator(firstChar_ActualName)
         ~ temp charNameTwo = translator(secondChar_ActualName)
         ~ temp charNameThree = translator(thirdChar_ActualName)
-        ~ temp charNameFour= translator(fourthChar_ActualName)
+        ~ temp charNameFour = translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
     
         {charTag(FourthCharacter, "neutral")}:       Frase
         
@@ -384,7 +387,8 @@
     ~ temp charNameOne = translator(firstChar_ActualName)
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
-    ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFour = translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
 
                 {charTag(FourthCharacter, "neutral")}:       Frase
@@ -556,6 +560,7 @@
         ~ temp charNameTwo = translator(secondChar_ActualName)
         ~ temp charNameThree = translator(thirdChar_ActualName)
         ~ temp charNameFour= translator(fourthChar_ActualName)
+        ~ temp charNameFive = translator(fifthChar_ActualName)
     
         
             {charTag(TheWitch, witch_state())}:     <i>Il giusto ingrediente renderà la ricetta di {player_name} e {charNameOne} musicale.
@@ -590,8 +595,8 @@
     ~ temp charNameOne = translator(firstChar_ActualName)
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
-    ~ temp charNameFour= translator(fourthChar_ActualName)
-    ~ temp charNameFive= translator(fifthChar_ActualName)
+    ~ temp charNameFour = translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
     ~ recipe_name_creator()
     ~ recipe_name_storage(FourthCharacter)
@@ -654,6 +659,7 @@
                 ~ temp charNameTwo = translator(secondChar_ActualName)
                 ~ temp charNameThree = translator(thirdChar_ActualName)
                 ~ temp charNameFour= translator(fourthChar_ActualName)
+                ~ temp charNameFive = translator(fifthChar_ActualName)
             
                         
             
@@ -672,6 +678,7 @@
                 ~ temp charNameTwo = translator(secondChar_ActualName)
                 ~ temp charNameThree = translator(thirdChar_ActualName)
                 ~ temp charNameFour= translator(fourthChar_ActualName)
+                ~ temp charNameFive = translator(fifthChar_ActualName)
               
 
             
@@ -686,6 +693,7 @@
                 ~ temp charNameTwo = translator(secondChar_ActualName)
                 ~ temp charNameThree = translator(thirdChar_ActualName)
                 ~ temp charNameFour= translator(fourthChar_ActualName)
+                ~ temp charNameFive = translator(fifthChar_ActualName)
             
                         
             
@@ -732,6 +740,7 @@
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
     
     {charTag(FourthCharacter, "neutral")}:       Frase
@@ -770,6 +779,7 @@
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
     ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
     {debug: passo per fourth_char_cooking_alone.}
     
@@ -816,9 +826,12 @@
     ~ temp charNameOne = translator(firstChar_ActualName)
     ~ temp charNameTwo = translator(secondChar_ActualName)
     ~ temp charNameThree = translator(thirdChar_ActualName)
-    ~ temp charNameFour= translator(fourthChar_ActualName)
+    ~ temp charNameFour = translator(fourthChar_ActualName)
+    ~ temp charNameFive = translator(fifthChar_ActualName)
 
-    
+    // La prima cena con Massimiliano dopo la morte di Fabio è stata difficile, perché non sapevano di cosa parlare, e Nonna faceva domande a cui lui rispondeva a monosillabi, senza chiederle nulla in cambio. Poi lei ha detto “ti riaccompagno a casa in moto”, e lui si è illuminato, ed hanno scoperto di avere una passione immensa per le moto in comune, e a una certa si è fatta così tardi che Massimiliano è rimasto a dormire da lei. Il giorno dopo se ne è andato all’Uni in fretta e furia, ma il fine settimana le ha portato un nuovo kit di bussole per la sua moto “perché non riusciva a vedere il casino e lo sporco in cui stavano le sue” e un paio di panini, e si sono messi a sistemare una vecchia moto che Nonna aveva recuperato per Perla, ma che lei non ha mai usato
+
+
     {charTag(FourthCharacter, "neutral")}:       Frase
    
             + \ {charTag(PG, "neutral")}:         Cosa pensi? Qual è la verità intellettuale dietro questa cosa? Cosa significa veramente?
