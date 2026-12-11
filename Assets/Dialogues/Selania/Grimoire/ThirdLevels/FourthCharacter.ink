@@ -60,6 +60,8 @@
     {
         - grimoire_fourthChar has grimFourthCharFranco:
 
+            Franco e {charNameFour} parlano di persone del passato, del presente, e del tempo che qui non passa mai. Franco vorrebbe che riprendesse a scorrere, così da poter vedere i suoi girini crescere. A Franco non importa di morire per questo.
+
     }
 
     {

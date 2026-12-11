@@ -1043,8 +1043,9 @@
 
 
 === frog_and_fourth_char_chit_chat
-// - Qui li vedo bene a parlare o di OUJ, o di K., e forse Nonna scopre cose nuove su K.. Inoltre può essere una buona occasione per parlare del tempo bloccato, di come se la vive Franco, di mortalità, immortalità ed eredità.
+// - Qui li vedo bene a parlare o di OUJ, o di K., e forse Nonna scopre cose nuove su K.. Inoltre può essere una buona occasione per parlare del tempo bloccato, di come se la vive Franco, di mortalità, immortalità ed eredità. E la cosa dei social di Perla.
 //     - Recuperare anche quel pezzo di Joanna Russ sulla legacy. → non riesco a trovarla da nessuna parte: me la sono sognata? XD
+
         ~ temp charNameOne = translator(firstChar_ActualName)
         ~ temp charNameTwo = translator(secondChar_ActualName)
         ~ temp charNameThree = translator(thirdChar_ActualName)
@@ -1052,13 +1053,95 @@
         ~ temp charNameFive = translator(fifthChar_ActualName)
 
         //Aggiungiamo a lista list_currentActors
-        ~ list_currentActors += ThirdCharacter
+                ~ list_currentActors += ThirdCharacter
 
              //Check per bloccare il sigillo Altare
-        ~ fourthChar_blocking_Altar_sigil()    
+                ~ fourthChar_blocking_Altar_sigil()    
     
+        {charTag(Franco, "party")}:                                             Come quella volta sotto il vino!
+        {charTag(FourthCharacter, "neutral")}:                                  Pino, Franco, era il pino.
 
-        {charTag(FourthCharacter, "neutral")}:       Frase
+        {charTag(Franco, "question")}:                                          Pino il girino?
+                                                                                Gira ancora?
+        {charTag(Franco, "neutral")}:                                           Che scena pietosa.
+        {charTag(Franco, "party")}:                                             Che non è pietrosa, che è quando i mariti si nascondono sotto i sassi così li cerco.
+        {charTag(Franco, "neutral")}:                                           Anche se poi piangono quando li trovo.
+
+        {charTag(FourthCharacter, "gossip")}:                                   Il Pino è ancora in giro? Ormai avrà sessant'anni.
+
+        {charTag(Franco, "neutral")}:                                           Qui è tutto come quando te ne sei andata {charNameFour}.
+                                                                                Non cresce mai niente.
+                                                                                A parte la mia fame.
+        {charTag(Franco, "party")}:                                             Quella è infinita.
+
+        {charTag(FourthCharacter, "neutral")}:                                  Anche fuori c'è gente a cui non cresce mai nulla, Franchino mio.
+        {charTag(FourthCharacter, "gossip")}:                                   Come la Perla, a cui il cervello si è fermato nell'Ottantasei.
+                                                                                Ora si è messa pure in testa che dobbiamo diventare famose su Tik Tok, tipo la De Crescenzo.
+        {charTag(FourthCharacter, "frustrated")}:                               Vuole farmi imparare i balletti scemi.
+
+        {charTag(Franco, "question")}:                                          Non ho capito un girino di quello che hai detto, {charNameFour}.
+
+        {charTag(FourthCharacter, "gossip")}:                                   Siamo in due Franchino.
+
+        {charTag(FourthCharacter, "verbose")}:                                  Ma se qui non è cambiato nulla, vuol dire che ricordi tutto di quei giorni?
+
+        {charTag(Franco, "question")}:                                          Quali giorni?
+
+        {charTag(FourthCharacter, "verbose")}:                                  Quelli con la Katia e le altre.
+        {charTag(FourthCharacter, "neutral")}:                                  Tu e la Katia eravate inseparabili.
+
+        {charTag(Franco, "party")}:                                             Katia!
+        {charTag(Franco, "neutral")}:                                           Lei sa di sicuro come risolvere questo pasticcio.
+        {charTag(Franco, "question")}:                                          E dove ho lasciato i miei braccioli.
+
+        {charTag(FourthCharacter, "neutral")}:                                  Quale pasticcio?
+
+        {charTag(Franco, "question")}:                                          Quello di alghette?
+                                                                                O col battuto di formiche?
+        {charTag(Franco, "neutral")}:                                           Anche se ora che sono vegetariano
+
+        {charTag(FourthCharacter, "frustrated")}:                               Franco!
+        {charTag(FourthCharacter, "gossip")}:                                   Quale pasticcio può risolvere Katia?
+        
+        {charTag(Franco, "neutral")}:                                           Quello del tempo fermo.
+
+        {charTag(FourthCharacter, "melanchonic")}:                              Non.
+        {charTag(FourthCharacter, "neutral")}:                                  Non sei contento di essere immortale?
+
+        {charTag(Franco, "neutral")}:                                           Non è male, ma vorrei che cambiasse qualcosa cra.
+                                                                                La cosa più brutta è che i girini non crescono mai.
+                                                                                Non sapranno mai cosa si prova a sgranchirsi le zampe.
+                                                                                Innamorarsi.
+        {charTag(Franco, "party")}:                                             Grattarsi il naso.
+
+        {charTag(FourthCharacter, "neutral")}:                                  Ma non hai un naso.
+
+        {charTag(Franco, "neutral")}:                                           Ma potrebbe crescermi!
+
+        {charTag(FourthCharacter, "melanchonic")}:                              Almeno hai tempo per riparare ai tuoi errori.
+
+        {charTag(Franco, "neutral")}:                                           Ma i miei girini non possono imparare dai loro, così.
+
+        {charTag(FourthCharacter, "melanchonic")}:                              Quindi vuoi che il tempo riprenda a scorrere?
+        {charTag(FourthCharacter, "frustrated")}:                               Vuoi morire?
+
+        {charTag(Franco, "neutral")}:                                           Cra.
+                                                                                Non so se voglio.
+                                                                                Ma so che è giusto.
+                                                                                Come quando zia Graaak vorrebbe mangiarsi tutto il panettone, ma poi il bi abete non glielo permette.
+
+        {charTag(FourthCharacter, "neutral")}:                                  Intendi il diabete?
+
+        {charTag(Franco, "neutral")}:                                           No, Gianni il bi abete, quello con gli aghi rosa, blu e viola.
+        {charTag(Franco, "party")}:                                             È il medico di famiglia.
+
+        {charTag(FourthCharacter, "neutral")}:                                  Darei tutto per un po' di tempo fermo.
+        {charTag(FourthCharacter, "melanchonic")}:                              Un'occasione per cui qualsiasi cosa faccia non ci sono conseguenze.
+        {charTag(FourthCharacter, "neutral")}:                                  Dove posso provare, aspettare, riposare.
+                                                                                E tu {player_name}?
+
+                                                                        
+
         - 
                 + \ {charTag(PG, "neutral")}:               Cosa senti/hai sentito davvero ("davvero" è importante, è un andare in fondo alle emozioni)?
                         -> glyph_choice_manager(false, waterC)->
@@ -1080,7 +1163,14 @@
                         -> glyph_choice_manager(false, fireC)-> 
                         
         -
+        {charTag(FourthCharacter, "neutral")}:                                  Ma Franchino, me lo fai conoscere Gianni?
+        {charTag(FourthCharacter, "gossip")}:                                   Magari è l'uomo giusto per la Perla.
 
+        {charTag(Franco, "neutral")}:                                           Ora è in grattabuia.
+                                                                                Lanciava pigne ai boscaioli.
+                                                                                Lo useranno per due anni per le unghie dei gatti.
+
+        {charTag(FourthCharacter, "gossip")}:                                   Fintanto che resta duro alla Perla va bene, non ti preoccupare.
 
         -> fourth_char_closing_storylet ->
         ->->
